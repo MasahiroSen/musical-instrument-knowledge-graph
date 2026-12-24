@@ -49,7 +49,7 @@ npm run preview
 
 可以在 Protégé 等工具中打开 `ontology/中国音乐文物本体.owl` 或 `ontology/乐器文物.rdf`。两者均为项目中保留的本体文件；尚未确认它们与期末 Neo4j 快照的精确版本对应关系。
 
-期末图谱快照为 `知识图谱文件.dump`。发布后请从仓库 Releases 下载；本地待发布副本位于被 Git 忽略的 `release-assets/` 中。恢复前需要确认生成该快照的 Neo4j 版本，并在独立数据库中验证。`graph/queries/` 保存原期末查询文档。
+期末图谱快照可从仓库 Releases 下载，附件名为 `instrument-knowledge-graph.dump`；本地副本位于被 Git 忽略的 `release-assets/知识图谱文件.dump`。备份已在 Neo4j Community 2026.11.0 的独立环境恢复并查询，创建快照时的 Neo4j 版本尚待确认。`graph/queries/` 保存原期末查询文档。
 
 `graph/import/` 提供另一份严格本体对齐导入脚本和输入数据，**不能认定其能够重建期末快照**。脚本配置及历史检查结果见 [图谱说明](docs/graph.md)；`graph/schema/proposed/` 为另一份设计方案，不应直接当作期末快照的实际 Schema。
 
