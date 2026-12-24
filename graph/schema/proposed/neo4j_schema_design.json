@@ -1,0 +1,391 @@
+{
+  "project": "体鸣类传统乐器考古文物知识图谱构建与应用",
+  "design_principles": [
+    "Neo4j 以 Artifact 为中心承载真实考古实例；music.rdf 中现有假实例不导入生产图，只保留类、属性、层级作为 Schema 来源。",
+    "总体沿用本体结构：乐器、地点、年代、材质、工艺、纹饰、铭文、机构、人物、文献等核心类不变。",
+    "补充但不推翻结构：新增 Part、Dimension、ArchaeologicalEvent、Place、ExtractionMention，以适配《中国音乐文物大系》条目化文本和抽取证据追踪。",
+    "RDF 类名/属性名可保留为 ontologyUri；Neo4j 使用稳定英文 Label/Relationship 类型，中文名称作为 zh_name/alias 属性。"
+  ],
+  "source_profile_file": "data_ontology_profile.json",
+  "node_labels": [
+    {
+      "label": "Artifact",
+      "zh_name": "乐器文物实例",
+      "basis": "music.rdf: 乐器；数据: 乐器/器物名",
+      "key": "artifactId",
+      "core_properties": "name, sourceVolume, sourceTaskId, rawText, normalizedName, notes"
+    },
+    {
+      "label": "InstrumentCategory",
+      "zh_name": "乐器类别",
+      "basis": "music.rdf: 乐器分类及子类；补充体鸣类体系",
+      "key": "categoryId",
+      "core_properties": "name, chineseName, parentName, classificationSystem"
+    },
+    {
+      "label": "ExcavationSite",
+      "zh_name": "出土地点/遗址/墓葬",
+      "basis": "music.rdf: 出土地点；数据: 出土地点、墓葬、遗址",
+      "key": "siteId",
+      "core_properties": "name, province, city, county, detail, latitude, longitude"
+    },
+    {
+      "label": "Place",
+      "zh_name": "地名/行政区",
+      "basis": "补充：支撑省市县层级与地点规范化",
+      "key": "placeId",
+      "core_properties": "name, level, parentName"
+    },
+    {
+      "label": "HistoricalPeriod",
+      "zh_name": "历史时期/年代",
+      "basis": "music.rdf: 历史时期；数据: 历史时期、朝代、年代",
+      "key": "periodId",
+      "core_properties": "name, startYear, endYear, dynasty, normalizedText"
+    },
+    {
+      "label": "Material",
+      "zh_name": "材质",
+      "basis": "music.rdf: 材质；数据: 材料/材质",
+      "key": "materialId",
+      "core_properties": "name, materialGroup"
+    },
+    {
+      "label": "Technique",
+      "zh_name": "工艺/制作技术",
+      "basis": "music.rdf: 制作工艺；数据: 工艺、铸造、烧制、雕刻等",
+      "key": "techniqueId",
+      "core_properties": "name, techniqueGroup"
+    },
+    {
+      "label": "ShapeForm",
+      "zh_name": "形制",
+      "basis": "music.rdf: 形制；数据: 形制纹饰文本",
+      "key": "formId",
+      "core_properties": "name, description"
+    },
+    {
+      "label": "Decoration",
+      "zh_name": "纹饰/装饰",
+      "basis": "music.rdf: 纹饰；数据: 纹饰、图案、兽面纹等",
+      "key": "decorationId",
+      "core_properties": "name, motifType, description"
+    },
+    {
+      "label": "Inscription",
+      "zh_name": "铭文",
+      "basis": "music.rdf: 铭文；数据: 铭文/题记",
+      "key": "inscriptionId",
+      "core_properties": "text, scriptType, description"
+    },
+    {
+      "label": "Condition",
+      "zh_name": "保存状况",
+      "basis": "music.rdf: 保存状况；数据: 保存状况",
+      "key": "conditionId",
+      "core_properties": "name, description, completeness, restorationState"
+    },
+    {
+      "label": "AcousticProperty",
+      "zh_name": "音乐性能",
+      "basis": "music.rdf: 音乐性能；数据: 音乐性能、音高、频率、调音痕迹",
+      "key": "acousticPropertyId",
+      "core_properties": "description, pitch, frequency, tuningTrace"
+    },
+    {
+      "label": "Dimension",
+      "zh_name": "尺寸/度量",
+      "basis": "补充：数据属性实体化，便于多部位多指标查询",
+      "key": "dimensionId",
+      "core_properties": "part, metric, value, unit, rawText"
+    },
+    {
+      "label": "Identifier",
+      "zh_name": "编号/田野号",
+      "basis": "music.rdf: hasAccessionNumber、hasSerialNumber；数据: 编号、田野号",
+      "key": "identifierId",
+      "core_properties": "value, identifierType, assigningInstitution, rawText"
+    },
+    {
+      "label": "Part",
+      "zh_name": "部位",
+      "basis": "本体需补充：体鸣乐器常见部位，如钮、钲、鼓、枚、甬、孔等",
+      "key": "partId",
+      "core_properties": "name, partGroup, description"
+    },
+    {
+      "label": "CollectionInstitution",
+      "zh_name": "收藏/保管机构",
+      "basis": "music.rdf: 机构；数据: 藏处、收藏单位、保管单位",
+      "key": "institutionId",
+      "core_properties": "name, institutionType, placeName"
+    },
+    {
+      "label": "Person",
+      "zh_name": "人物",
+      "basis": "music.rdf: 人物；数据: 发现者、发掘者、作者等",
+      "key": "personId",
+      "core_properties": "name, role"
+    },
+    {
+      "label": "ArchaeologicalEvent",
+      "zh_name": "考古事件",
+      "basis": "补充：发现/发掘/采集事件承接时间、地点、参与者",
+      "key": "eventId",
+      "core_properties": "eventType, dateText, normalizedDate, description"
+    },
+    {
+      "label": "Literature",
+      "zh_name": "文献/书目来源",
+      "basis": "music.rdf: 文献；数据源: 中国音乐文物大系各卷",
+      "key": "literatureId",
+      "core_properties": "title, volume, page, publisher, year"
+    },
+    {
+      "label": "Image",
+      "zh_name": "图像/版图",
+      "basis": "music.rdf: 图像；数据可扩展图片路径、页码",
+      "key": "imageId",
+      "core_properties": "caption, path, page, source"
+    },
+    {
+      "label": "ExtractionMention",
+      "zh_name": "抽取证据片段",
+      "basis": "补充：保留 NER/RE 来源、置信度、人工修订状态",
+      "key": "mentionId",
+      "core_properties": "text, start, end, label, confidence, taskId, sourceFile"
+    }
+  ],
+  "relationship_types": [
+    {
+      "type": "INSTANCE_OF",
+      "zh_name": "属于类别",
+      "start": "Artifact",
+      "end": "InstrumentCategory",
+      "basis": "rdf:type / 分类体系",
+      "properties": "confidence, source"
+    },
+    {
+      "type": "SUBCATEGORY_OF",
+      "zh_name": "上位类别",
+      "start": "InstrumentCategory",
+      "end": "InstrumentCategory",
+      "basis": "rdfs:subClassOf",
+      "properties": "source"
+    },
+    {
+      "type": "EXCAVATED_AT",
+      "zh_name": "出土于",
+      "start": "Artifact",
+      "end": "ExcavationSite",
+      "basis": "music.rdf: unearthedAt",
+      "properties": "confidence, sourceText"
+    },
+    {
+      "type": "LOCATED_IN",
+      "zh_name": "位于",
+      "start": "ExcavationSite|Institution|Place",
+      "end": "Place",
+      "basis": "地点层级补充",
+      "properties": "level, confidence"
+    },
+    {
+      "type": "DATED_TO",
+      "zh_name": "年代为",
+      "start": "Artifact|ArchaeologicalEvent",
+      "end": "HistoricalPeriod",
+      "basis": "music.rdf: belongsToPeriod",
+      "properties": "rawText, confidence"
+    },
+    {
+      "type": "MADE_OF",
+      "zh_name": "材质为",
+      "start": "Artifact|Part",
+      "end": "Material",
+      "basis": "music.rdf: madeOf",
+      "properties": "rawText, confidence"
+    },
+    {
+      "type": "MADE_BY_TECHNIQUE",
+      "zh_name": "制作工艺为",
+      "start": "Artifact|Part",
+      "end": "Technique",
+      "basis": "music.rdf: madeWithTechnique",
+      "properties": "rawText, confidence"
+    },
+    {
+      "type": "HAS_FORM",
+      "zh_name": "具有形制",
+      "start": "Artifact",
+      "end": "ShapeForm",
+      "basis": "music.rdf: hasShape",
+      "properties": "description, confidence"
+    },
+    {
+      "type": "HAS_DECORATION",
+      "zh_name": "具有纹饰",
+      "start": "Artifact|Part",
+      "end": "Decoration",
+      "basis": "music.rdf: hasDecoration",
+      "properties": "position, rawText, confidence"
+    },
+    {
+      "type": "BEARS_INSCRIPTION",
+      "zh_name": "带有铭文",
+      "start": "Artifact|Part",
+      "end": "Inscription",
+      "basis": "music.rdf: bearsInscription",
+      "properties": "position, confidence"
+    },
+    {
+      "type": "HAS_CONDITION",
+      "zh_name": "保存状况为",
+      "start": "Artifact|Part",
+      "end": "Condition",
+      "basis": "music.rdf: hasCondition；数据实体: 保存状况",
+      "properties": "rawText, confidence"
+    },
+    {
+      "type": "HAS_ACOUSTIC_PROPERTY",
+      "zh_name": "具有音乐性能",
+      "start": "Artifact",
+      "end": "AcousticProperty",
+      "basis": "music.rdf: hasAcousticProperty；字段: 音乐性能",
+      "properties": "rawText, confidence"
+    },
+    {
+      "type": "HAS_PART",
+      "zh_name": "具有部位",
+      "start": "Artifact|Part",
+      "end": "Part",
+      "basis": "本体补充：部位结构",
+      "properties": "quantity, description, confidence"
+    },
+    {
+      "type": "HAS_DIMENSION",
+      "zh_name": "具有尺寸",
+      "start": "Artifact|Part",
+      "end": "Dimension",
+      "basis": "数据属性实体化",
+      "properties": "sourceText, confidence"
+    },
+    {
+      "type": "HAS_IDENTIFIER",
+      "zh_name": "具有编号",
+      "start": "Artifact",
+      "end": "Identifier",
+      "basis": "music.rdf: hasAccessionNumber/hasSerialNumber；字段: 编号、田野号",
+      "properties": "sourceText, confidence"
+    },
+    {
+      "type": "COLLECTED_BY",
+      "zh_name": "收藏/保管于",
+      "start": "Artifact",
+      "end": "CollectionInstitution",
+      "basis": "music.rdf: collectedBy / heldBy",
+      "properties": "rawText, confidence"
+    },
+    {
+      "type": "FORMERLY_HELD_BY",
+      "zh_name": "曾藏于",
+      "start": "Artifact",
+      "end": "CollectionInstitution",
+      "basis": "字段: 原藏机构；本体 heldBy 的历史化补充",
+      "properties": "rawText, confidence"
+    },
+    {
+      "type": "DISCOVERED_IN_EVENT",
+      "zh_name": "发现于事件",
+      "start": "Artifact",
+      "end": "ArchaeologicalEvent",
+      "basis": "事件化补充",
+      "properties": "confidence"
+    },
+    {
+      "type": "TRANSFERRED_IN_EVENT",
+      "zh_name": "移交于事件",
+      "start": "Artifact",
+      "end": "ArchaeologicalEvent",
+      "basis": "字段: 移交时间；事件化补充",
+      "properties": "confidence"
+    },
+    {
+      "type": "EVENT_AT",
+      "zh_name": "事件发生地点",
+      "start": "ArchaeologicalEvent",
+      "end": "ExcavationSite|Place",
+      "basis": "事件化补充",
+      "properties": "confidence"
+    },
+    {
+      "type": "INVOLVES_PERSON",
+      "zh_name": "涉及人物",
+      "start": "ArchaeologicalEvent",
+      "end": "Person",
+      "basis": "music.rdf: discoveredBy 等",
+      "properties": "role, confidence"
+    },
+    {
+      "type": "DOCUMENTED_IN",
+      "zh_name": "记载于",
+      "start": "Artifact",
+      "end": "Literature",
+      "basis": "music.rdf: documentedIn",
+      "properties": "page, entryTitle, sourceFile"
+    },
+    {
+      "type": "HAS_IMAGE",
+      "zh_name": "有图像",
+      "start": "Artifact",
+      "end": "Image",
+      "basis": "music.rdf: depictedIn / hasImage",
+      "properties": "caption, page"
+    },
+    {
+      "type": "EVIDENCED_BY",
+      "zh_name": "由片段支持",
+      "start": "Artifact|Relationship",
+      "end": "ExtractionMention",
+      "basis": "NER/RE 溯源",
+      "properties": "extractor, reviewed"
+    },
+    {
+      "type": "SAME_AS",
+      "zh_name": "同义/归一",
+      "start": "Any",
+      "end": "Any",
+      "basis": "实体规范化补充",
+      "properties": "reason, confidence"
+    }
+  ],
+  "recommended_constraints": [
+    "CREATE CONSTRAINT artifact_id IF NOT EXISTS FOR (n:Artifact) REQUIRE n.artifactId IS UNIQUE",
+    "CREATE CONSTRAINT instrumentcategory_id IF NOT EXISTS FOR (n:InstrumentCategory) REQUIRE n.categoryId IS UNIQUE",
+    "CREATE CONSTRAINT excavationsite_id IF NOT EXISTS FOR (n:ExcavationSite) REQUIRE n.siteId IS UNIQUE",
+    "CREATE CONSTRAINT place_id IF NOT EXISTS FOR (n:Place) REQUIRE n.placeId IS UNIQUE",
+    "CREATE CONSTRAINT historicalperiod_id IF NOT EXISTS FOR (n:HistoricalPeriod) REQUIRE n.periodId IS UNIQUE",
+    "CREATE CONSTRAINT material_id IF NOT EXISTS FOR (n:Material) REQUIRE n.materialId IS UNIQUE",
+    "CREATE CONSTRAINT technique_id IF NOT EXISTS FOR (n:Technique) REQUIRE n.techniqueId IS UNIQUE",
+    "CREATE CONSTRAINT shapeform_id IF NOT EXISTS FOR (n:ShapeForm) REQUIRE n.formId IS UNIQUE",
+    "CREATE CONSTRAINT decoration_id IF NOT EXISTS FOR (n:Decoration) REQUIRE n.decorationId IS UNIQUE",
+    "CREATE CONSTRAINT inscription_id IF NOT EXISTS FOR (n:Inscription) REQUIRE n.inscriptionId IS UNIQUE",
+    "CREATE CONSTRAINT condition_id IF NOT EXISTS FOR (n:Condition) REQUIRE n.conditionId IS UNIQUE",
+    "CREATE CONSTRAINT acousticproperty_id IF NOT EXISTS FOR (n:AcousticProperty) REQUIRE n.acousticPropertyId IS UNIQUE",
+    "CREATE CONSTRAINT dimension_id IF NOT EXISTS FOR (n:Dimension) REQUIRE n.dimensionId IS UNIQUE",
+    "CREATE CONSTRAINT identifier_id IF NOT EXISTS FOR (n:Identifier) REQUIRE n.identifierId IS UNIQUE",
+    "CREATE CONSTRAINT part_id IF NOT EXISTS FOR (n:Part) REQUIRE n.partId IS UNIQUE",
+    "CREATE CONSTRAINT collectioninstitution_id IF NOT EXISTS FOR (n:CollectionInstitution) REQUIRE n.institutionId IS UNIQUE",
+    "CREATE CONSTRAINT person_id IF NOT EXISTS FOR (n:Person) REQUIRE n.personId IS UNIQUE",
+    "CREATE CONSTRAINT archaeologicalevent_id IF NOT EXISTS FOR (n:ArchaeologicalEvent) REQUIRE n.eventId IS UNIQUE",
+    "CREATE CONSTRAINT literature_id IF NOT EXISTS FOR (n:Literature) REQUIRE n.literatureId IS UNIQUE",
+    "CREATE CONSTRAINT image_id IF NOT EXISTS FOR (n:Image) REQUIRE n.imageId IS UNIQUE",
+    "CREATE CONSTRAINT extractionmention_id IF NOT EXISTS FOR (n:ExtractionMention) REQUIRE n.mentionId IS UNIQUE"
+  ],
+  "import_layers": [
+    "1_schema: 创建约束、索引和基础分类/本体节点。",
+    "2_dictionary: 导入体鸣类类别、部位、材质、纹饰、时期、地名、机构等规范词表。",
+    "3_artifact: 从人工修订 JSON/xlsx 导入 Artifact 及其属性。",
+    "4_relations: 根据 NER/RE 结果和规则映射导入关系，同时创建 ExtractionMention 溯源节点。",
+    "5_review: 对低置信、歧义、跨卷同名实体执行人工审核和 SAME_AS 归一。"
+  ]
+}

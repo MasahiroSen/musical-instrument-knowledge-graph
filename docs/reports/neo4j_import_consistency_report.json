@@ -1,0 +1,27 @@
+{
+  "instance_nodes": 10955,
+  "instance_nodes_without_instanceof": 0,
+  "instance_nodes_without_instanceof_samples": [],
+  "instanceof_to_non_ontology_class": 0,
+  "instanceof_to_non_ontology_class_samples": [],
+  "ontology_classes": 216,
+  "ontology_object_properties": 36,
+  "ontology_data_properties": 27,
+  "object_relations_without_ontology_property": 0,
+  "object_relations_without_ontology_property_samples": [],
+  "data_property_assertions_to_non_data_property": 0,
+  "data_property_assertions_to_non_data_property_samples": [],
+  "build_stats": {
+    "records": 1225,
+    "relation_endpoint_fallback_nodes": 0,
+    "data_property_assertions": 18821,
+    "unresolved_data_properties": 0,
+    "nodes": 10955,
+    "relations": 54347
+  },
+  "error_counts_after_checks": {
+    "WARNING": 4714,
+    "TOTAL": 4726,
+    "ERROR": 12
+  }
+}

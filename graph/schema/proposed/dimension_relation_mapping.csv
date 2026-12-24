@@ -1,0 +1,17 @@
+﻿source_relation_label,neo4j_relationship,dimension_metric,start_node,end_node,notes
+全长,HAS_DIMENSION,overallLength,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+全高,HAS_DIMENSION,overallHeight,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+全宽,HAS_DIMENSION,overallWidth,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+全径,HAS_DIMENSION,overallDiameter,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+全重,HAS_DIMENSION,overallWeight,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+全体厚度,HAS_DIMENSION,overallThickness,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+有长度,HAS_DIMENSION,partLength,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+有高度,HAS_DIMENSION,partHeight,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+有宽度,HAS_DIMENSION,partWidth,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+有直径,HAS_DIMENSION,partDiameter,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+有厚度,HAS_DIMENSION,partThickness,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+有间距,HAS_DIMENSION,partSpacing,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+有数量,HAS_DIMENSION,partCount,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+形状说明,HAS_DIMENSION,shapeDescription,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+尺寸说明,HAS_DIMENSION,dimensionNote,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。
+relation,REVIEW_REQUIRED,reviewRequired,Artifact 或 Part,Dimension,标注关系把乐器/部件连接到数据属性；导入时将数据属性实体化为 Dimension 节点。

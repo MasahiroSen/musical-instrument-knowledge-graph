@@ -1,0 +1,26 @@
+﻿type,zh_name,start,end,basis,properties
+INSTANCE_OF,属于类别,Artifact,InstrumentCategory,rdf:type / 分类体系,"confidence, source"
+SUBCATEGORY_OF,上位类别,InstrumentCategory,InstrumentCategory,rdfs:subClassOf,source
+EXCAVATED_AT,出土于,Artifact,ExcavationSite,music.rdf: unearthedAt,"confidence, sourceText"
+LOCATED_IN,位于,ExcavationSite|Institution|Place,Place,地点层级补充,"level, confidence"
+DATED_TO,年代为,Artifact|ArchaeologicalEvent,HistoricalPeriod,music.rdf: belongsToPeriod,"rawText, confidence"
+MADE_OF,材质为,Artifact|Part,Material,music.rdf: madeOf,"rawText, confidence"
+MADE_BY_TECHNIQUE,制作工艺为,Artifact|Part,Technique,music.rdf: madeWithTechnique,"rawText, confidence"
+HAS_FORM,具有形制,Artifact,ShapeForm,music.rdf: hasShape,"description, confidence"
+HAS_DECORATION,具有纹饰,Artifact|Part,Decoration,music.rdf: hasDecoration,"position, rawText, confidence"
+BEARS_INSCRIPTION,带有铭文,Artifact|Part,Inscription,music.rdf: bearsInscription,"position, confidence"
+HAS_CONDITION,保存状况为,Artifact|Part,Condition,music.rdf: hasCondition；数据实体: 保存状况,"rawText, confidence"
+HAS_ACOUSTIC_PROPERTY,具有音乐性能,Artifact,AcousticProperty,music.rdf: hasAcousticProperty；字段: 音乐性能,"rawText, confidence"
+HAS_PART,具有部位,Artifact|Part,Part,本体补充：部位结构,"quantity, description, confidence"
+HAS_DIMENSION,具有尺寸,Artifact|Part,Dimension,数据属性实体化,"sourceText, confidence"
+HAS_IDENTIFIER,具有编号,Artifact,Identifier,music.rdf: hasAccessionNumber/hasSerialNumber；字段: 编号、田野号,"sourceText, confidence"
+COLLECTED_BY,收藏/保管于,Artifact,CollectionInstitution,music.rdf: collectedBy / heldBy,"rawText, confidence"
+FORMERLY_HELD_BY,曾藏于,Artifact,CollectionInstitution,字段: 原藏机构；本体 heldBy 的历史化补充,"rawText, confidence"
+DISCOVERED_IN_EVENT,发现于事件,Artifact,ArchaeologicalEvent,事件化补充,confidence
+TRANSFERRED_IN_EVENT,移交于事件,Artifact,ArchaeologicalEvent,字段: 移交时间；事件化补充,confidence
+EVENT_AT,事件发生地点,ArchaeologicalEvent,ExcavationSite|Place,事件化补充,confidence
+INVOLVES_PERSON,涉及人物,ArchaeologicalEvent,Person,music.rdf: discoveredBy 等,"role, confidence"
+DOCUMENTED_IN,记载于,Artifact,Literature,music.rdf: documentedIn,"page, entryTitle, sourceFile"
+HAS_IMAGE,有图像,Artifact,Image,music.rdf: depictedIn / hasImage,"caption, page"
+EVIDENCED_BY,由片段支持,Artifact|Relationship,ExtractionMention,NER/RE 溯源,"extractor, reviewed"
+SAME_AS,同义/归一,Any,Any,实体规范化补充,"reason, confidence"

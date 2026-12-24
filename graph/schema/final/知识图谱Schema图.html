@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中国乐器文物知识图谱 Schema</title>
+  <style>
+    :root {
+      --ink: #111827;
+      --muted: #4b5563;
+      --line: #111827;
+      --panel: #ffffff;
+      --border: #d1d5db;
+      --blue-soft: #eef6ff;
+      --green-soft: #f3faf3;
+      --orange-soft: #fff7ed;
+      --gray-soft: #f6f7f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", Arial, sans-serif;
+    }
+    .page {
+      width: 1480px;
+      margin: 0 auto;
+      padding: 26px 34px 38px;
+      background: #fff;
+    }
+    h1 {
+      margin: 0 0 20px;
+      text-align: center;
+      font-size: 34px;
+      line-height: 1.25;
+      font-weight: 800;
+      letter-spacing: .02em;
+    }
+    .schema {
+      position: relative;
+      height: 760px;
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      background: linear-gradient(180deg, #fff 0%, #fbfcfe 100%);
+      overflow: hidden;
+    }
+    .zone-title {
+      position: absolute;
+      top: 22px;
+      width: 360px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.6px solid var(--border);
+      border-radius: 999px;
+      background: #fff;
+      font-size: 17px;
+      font-weight: 800;
+      z-index: 5;
+    }
+    .zone-title.left { left: 72px; }
+    .zone-title.right { right: 72px; }
+    .zone-title.bottom { left: 532px; top: 486px; width: 356px; }
+    .card {
+      position: absolute;
+      z-index: 5;
+      border: 2px solid var(--line);
+      border-radius: 13px;
+      background: var(--panel);
+      box-shadow: 0 2px 6px rgba(17, 24, 39, .05);
+      padding: 10px 12px;
+    }
+    .card h2,
+    .card h3 {
+      margin: 0 0 7px;
+      text-align: center;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+    .card h2 { font-size: 26px; }
+    .card h3 { font-size: 19px; }
+    .center-card {
+      left: 540px;
+      top: 258px;
+      width: 340px;
+      min-height: 214px;
+      background: var(--blue-soft);
+      border-width: 2.5px;
+      padding: 14px;
+    }
+    .left-card,
+    .right-card {
+      width: 335px;
+      min-height: 96px;
+    }
+    .left-card { left: 72px; background: var(--green-soft); }
+    .right-card { right: 72px; background: var(--orange-soft); }
+    .part { top: 88px; }
+    .material { top: 235px; }
+    .decoration { top: 382px; }
+    .inscription { top: 529px; }
+    .period { top: 74px; }
+    .place { top: 202px; }
+    .org { top: 330px; }
+    .doc { top: 458px; }
+    .person { top: 586px; }
+    .music-card {
+      left: 532px;
+      top: 530px;
+      width: 356px;
+      min-height: 82px;
+      background: #f1f7ff;
+    }
+    .props {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11.5px;
+      line-height: 1.38;
+      color: #263241;
+      background: #fff;
+    }
+    .props th,
+    .props td {
+      border: 1px solid #cdd5df;
+      padding: 5px 7px;
+      vertical-align: top;
+    }
+    .props th {
+      text-align: center;
+      white-space: nowrap;
+      background: #f3f4f6;
+      font-weight: 800;
+    }
+    .info-table th { width: auto; text-align: center; white-space: nowrap; }
+    .info-table td { width: 50%; text-align: left; }
+    .info-table td:first-child { color: var(--muted); }
+    .schema svg,
+    .tree-panel svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .arrow, .tree-arrow {
+      fill: none;
+      stroke: var(--line);
+      stroke-width: 2.1;
+      marker-end: url(#arrowHead);
+    }
+    .tree-arrow { stroke-width: 1.9; }
+    .rel-pill {
+      position: absolute;
+      z-index: 4;
+      min-width: 72px;
+      padding: 3px 8px;
+      border: 1.5px solid #9ca3af;
+      border-radius: 999px;
+      background: rgba(255,255,255,.96);
+      color: #1f2937;
+      font-size: 13px;
+      line-height: 1.2;
+      text-align: center;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .section-title {
+      margin: 28px 0 14px;
+      padding-left: 12px;
+      border-left: 5px solid var(--line);
+      font-size: 24px;
+      line-height: 1.25;
+      font-weight: 850;
+    }
+    .hierarchy-grid { display: block; }
+    .tree-panel {
+      position: relative;
+      width: 100%;
+      height: 820px;
+      margin-bottom: 24px;
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      background: #fff;
+      overflow: hidden;
+    }
+    .tree-panel.compact-tree { height: 590px; }
+    .tree-panel h2 {
+      position: absolute;
+      top: 16px;
+      left: 0;
+      width: 100%;
+      margin: 0;
+      text-align: center;
+      font-size: 22px;
+      font-weight: 850;
+      z-index: 3;
+    }
+    .tree-node {
+      position: absolute;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #374151;
+      border-radius: 10px;
+      background: #fff;
+      min-height: 46px;
+      padding: 7px 10px;
+      text-align: center;
+      font-size: 14px;
+      line-height: 1.25;
+      font-weight: 800;
+      white-space: normal;
+    }
+    .root-node { background: var(--blue-soft); border-color: #111827; font-size: 18px; }
+    .child-node { background: var(--green-soft); }
+    .grand-node { background: var(--orange-soft); }
+    .leaf-node { background: var(--gray-soft); font-size: 13px; }
+    @media print {
+      body { background: #fff; }
+      .page { width: 1480px; padding: 20px 28px 28px; }
+      .schema, .tree-panel { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>中国乐器文物知识图谱 Schema</h1>
+
+    <section class="schema" aria-label="知识图谱 Schema 主图">
+      <svg viewBox="0 0 1412 760" aria-hidden="true">
+        <defs>
+          <marker id="arrowHead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#111827"></path>
+          </marker>
+        </defs>
+        <path class="arrow" d="M540 294 C500 254 468 136 407 136"></path>
+        <path class="arrow" d="M540 325 C500 310 468 283 407 283"></path>
+        <path class="arrow" d="M540 356 C500 392 468 430 407 430"></path>
+        <path class="arrow" d="M540 386 C500 440 468 577 407 577"></path>
+        <path class="arrow" d="M880 292 C925 230 960 122 1005 122"></path>
+        <path class="arrow" d="M880 320 C925 286 960 250 1005 250"></path>
+        <path class="arrow" d="M880 348 C925 360 960 378 1005 378"></path>
+        <path class="arrow" d="M880 376 C925 430 960 506 1005 506"></path>
+        <path class="arrow" d="M880 404 C925 482 960 634 1005 634"></path>
+        <path class="arrow" d="M710 472 L710 530"></path>
+      </svg>
+
+      <div class="zone-title left">物理表现模块</div>
+      <div class="zone-title right">背景信息模块</div>
+      <div class="zone-title bottom">音乐性能模块</div>
+
+      <span class="rel-pill" style="left:435px;top:184px;">有部件</span>
+      <span class="rel-pill" style="left:435px;top:294px;">材质为</span>
+      <span class="rel-pill" style="left:435px;top:404px;">有纹饰</span>
+      <span class="rel-pill" style="left:430px;top:512px;">带有铭文</span>
+      <span class="rel-pill" style="left:912px;top:172px;">制作于时期</span>
+      <span class="rel-pill" style="left:925px;top:258px;">出土自</span>
+      <span class="rel-pill" style="left:925px;top:362px;">现藏于</span>
+      <span class="rel-pill" style="left:925px;top:468px;">记载于</span>
+      <span class="rel-pill" style="left:925px;top:558px;">发现者</span>
+      <span class="rel-pill" style="left:724px;top:494px;">有音乐性能</span>
+
+      <article class="card center-card">
+        <h2>乐器</h2>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr>
+            <td>知识图谱中的核心类，表示具体乐器文物及其子类。</td>
+            <td>名称、保存状况、尺寸说明、考古资料描述、形制描述、全高、全长、全宽、全径、全体厚度、重量、馆藏号、田野号</td>
+          </tr>
+        </table>
+      </article>
+
+      <article class="card left-card part">
+        <h3>乐器部件</h3>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr><td>构成乐器形制的部位或构件。</td><td>名称、形状说明、尺寸说明、高度、长度、宽度、直径、数量</td></tr>
+        </table>
+      </article>
+      <article class="card left-card material">
+        <h3>材质</h3>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr><td>乐器或部件所使用的材料类别。</td><td>名称</td></tr>
+        </table>
+      </article>
+      <article class="card left-card decoration">
+        <h3>纹饰</h3>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr><td>乐器表面装饰纹样。</td><td>名称</td></tr>
+        </table>
+      </article>
+      <article class="card left-card inscription">
+        <h3>铭文</h3>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr><td>乐器上的文字刻写或题铭信息。</td><td>名称</td></tr>
+        </table>
+      </article>
+
+      <article class="card right-card period">
+        <h3>历史时期</h3>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr><td>乐器制作或使用所属的时代。</td><td>名称</td></tr>
+        </table>
+      </article>
+      <article class="card right-card place">
+        <h3>出土地点</h3>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr><td>乐器文物的出土地点。</td><td>名称</td></tr>
+        </table>
+      </article>
+      <article class="card right-card org">
+        <h3>机构</h3>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr><td>收藏、保管或研究乐器文物的机构。</td><td>名称</td></tr>
+        </table>
+      </article>
+      <article class="card right-card doc">
+        <h3>文献</h3>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr><td>记录或引用乐器文物信息的文献。</td><td>名称</td></tr>
+        </table>
+      </article>
+      <article class="card right-card person">
+        <h3>人物</h3>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr><td>与乐器发现、整理或研究相关的人物。</td><td>名称</td></tr>
+        </table>
+      </article>
+
+      <article class="card music-card">
+        <h3>音乐性能</h3>
+        <table class="props info-table">
+          <tr><th>类解释</th><th>数据属性</th></tr>
+          <tr><td>乐器的发音与声学表现信息。</td><td>名称</td></tr>
+        </table>
+      </article>
+    </section>
+
+    <h2 class="section-title">类层级结构</h2>
+
+    <section class="hierarchy-grid" aria-label="本体层级结构">
+      <div class="tree-panel">
+        <h2>乐器核心类层级</h2>
+        <svg viewBox="0 0 1412 820" aria-hidden="true">
+          <defs>
+            <marker id="treeHeadA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="#111827"></path>
+            </marker>
+          </defs>
+          <g class="tree-arrow" marker-end="url(#treeHeadA)">
+            <path d="M170 410 H220 V95 H250"></path>
+            <path d="M170 410 H220 V220 H250"></path>
+            <path d="M170 410 H220 V590 H250"></path>
+            <path d="M170 410 H220 V680 H250"></path>
+            <path d="M170 410 H220 V760 H250"></path>
+            <path d="M400 220 H455 V95 H500"></path>
+            <path d="M400 220 H455 V330 H500"></path>
+            <path d="M400 220 H455 V470 H500"></path>
+            <path d="M665 95 H720 V60 H770"></path>
+            <path d="M665 95 H720 V150 H770"></path>
+            <path d="M665 95 H720 V255 H770"></path>
+            <path d="M910 60 H960 V38 H1010"></path>
+            <path d="M910 60 H960 V78 H1010"></path>
+            <path d="M910 60 H960 V118 H1010"></path>
+            <path d="M910 150 H960 V158 H1010"></path>
+            <path d="M910 150 H960 V198 H1010"></path>
+            <path d="M910 255 H960 V238 H1010"></path>
+            <path d="M910 255 H960 V278 H1010"></path>
+            <path d="M910 255 H960 V318 H1010"></path>
+            <path d="M910 255 H960 V358 H1010"></path>
+            <path d="M665 330 H720 V320 H770"></path>
+            <path d="M665 330 H720 V370 H770"></path>
+            <path d="M665 470 H720 V455 H770"></path>
+            <path d="M665 470 H720 V505 H770"></path>
+            <path d="M665 470 H720 V555 H770"></path>
+          </g>
+        </svg>
+        <div class="tree-node root-node" style="left:60px;top:382px;width:110px;height:56px;">乐器</div>
+        <div class="tree-node child-node" style="left:250px;top:71px;width:150px;height:48px;">乐器附属器具</div>
+        <div class="tree-node child-node" style="left:250px;top:196px;width:150px;height:48px;">体鸣乐器</div>
+        <div class="tree-node child-node" style="left:250px;top:566px;width:150px;height:48px;">弦鸣乐器</div>
+        <div class="tree-node child-node" style="left:250px;top:656px;width:150px;height:48px;">气鸣乐器</div>
+        <div class="tree-node child-node" style="left:250px;top:736px;width:150px;height:48px;">膜鸣乐器</div>
+        <div class="tree-node grand-node" style="left:500px;top:71px;width:165px;height:48px;">敲奏体鸣乐器</div>
+        <div class="tree-node grand-node" style="left:500px;top:306px;width:165px;height:48px;">摇奏体鸣乐器</div>
+        <div class="tree-node grand-node" style="left:500px;top:446px;width:165px;height:48px;">碰奏体鸣乐器</div>
+        <div class="tree-node leaf-node" style="left:770px;top:40px;width:140px;height:40px;">打击器类</div>
+        <div class="tree-node leaf-node" style="left:770px;top:130px;width:140px;height:40px;">磬类</div>
+        <div class="tree-node leaf-node" style="left:770px;top:235px;width:140px;height:40px;">钟类</div>
+        <div class="tree-node leaf-node" style="left:1010px;top:20px;width:110px;height:36px;">槌类</div>
+        <div class="tree-node leaf-node" style="left:1010px;top:60px;width:110px;height:36px;">枹类</div>
+        <div class="tree-node leaf-node" style="left:1010px;top:100px;width:110px;height:36px;">棒类等</div>
+        <div class="tree-node leaf-node" style="left:1010px;top:140px;width:110px;height:36px;">特磬</div>
+        <div class="tree-node leaf-node" style="left:1010px;top:180px;width:110px;height:36px;">编磬等</div>
+        <div class="tree-node leaf-node" style="left:1010px;top:220px;width:110px;height:36px;">钮钟</div>
+        <div class="tree-node leaf-node" style="left:1010px;top:260px;width:110px;height:36px;">甬钟</div>
+        <div class="tree-node leaf-node" style="left:1010px;top:300px;width:110px;height:36px;">镈钟</div>
+        <div class="tree-node leaf-node" style="left:1010px;top:340px;width:110px;height:36px;">编钟等</div>
+        <div class="tree-node leaf-node" style="left:770px;top:300px;width:110px;height:40px;">铃</div>
+        <div class="tree-node leaf-node" style="left:770px;top:350px;width:110px;height:40px;">铎</div>
+        <div class="tree-node leaf-node" style="left:770px;top:435px;width:110px;height:40px;">板</div>
+        <div class="tree-node leaf-node" style="left:770px;top:485px;width:110px;height:40px;">钹</div>
+        <div class="tree-node leaf-node" style="left:770px;top:535px;width:110px;height:40px;">铙</div>
+      </div>
+
+      <div class="tree-panel compact-tree">
+        <h2>乐器部件类层级</h2>
+        <svg viewBox="0 0 1412 590" aria-hidden="true">
+          <defs>
+            <marker id="treeHeadB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="#111827"></path>
+            </marker>
+          </defs>
+          <g class="tree-arrow" marker-end="url(#treeHeadB)">
+            <!-- 乐器部件 → 二级部件类 -->
+            <path d="M190 300 H250 V94 H300"></path>
+            <path d="M190 300 H250 V204 H300"></path>
+            <path d="M190 300 H250 V314 H300"></path>
+            <path d="M190 300 H250 V424 H300"></path>
+            <path d="M190 300 H250 V524 H300"></path>
+
+            <!-- 体鸣部件 → 代表性三级部件类 -->
+            <path d="M460 204 H520 V118 H570"></path>
+            <path d="M460 204 H520 V229 H570"></path>
+            <path d="M460 204 H520 V369 H570"></path>
+
+            <!-- 通用体鸣部件 → 具体部件示例 -->
+            <path d="M730 118 H790 V78 H840"></path>
+            <path d="M730 118 H790 V123 H840"></path>
+            <path d="M730 118 H790 V168 H840"></path>
+
+            <!-- 钟类部件 → 具体部件示例 -->
+            <path d="M730 229 H790 V226 H840"></path>
+            <path d="M730 229 H790 V271 H840"></path>
+            <path d="M730 229 H790 V316 H840"></path>
+
+            <!-- 铜鼓部件等 → 具体部件示例 -->
+            <path d="M730 369 H790 V358 H840"></path>
+            <path d="M730 369 H790 V403 H840"></path>
+            <path d="M730 369 H790 V448 H840"></path>
+          </g>
+        </svg>
+        <div class="tree-node root-node" style="left:60px;top:272px;width:130px;height:56px;">乐器部件</div>
+
+        <div class="tree-node child-node" style="left:300px;top:70px;width:160px;height:48px;">通用部件</div>
+        <div class="tree-node child-node" style="left:300px;top:180px;width:160px;height:48px;">体鸣部件</div>
+        <div class="tree-node child-node" style="left:300px;top:290px;width:160px;height:48px;">弦鸣部件</div>
+        <div class="tree-node child-node" style="left:300px;top:400px;width:160px;height:48px;">气鸣部件</div>
+        <div class="tree-node child-node" style="left:300px;top:500px;width:160px;height:48px;">膜鸣部件</div>
+
+        <div class="tree-node grand-node" style="left:570px;top:94px;width:160px;height:48px;">通用体鸣部件</div>
+        <div class="tree-node grand-node" style="left:570px;top:205px;width:160px;height:48px;">钟类部件</div>
+        <div class="tree-node grand-node" style="left:570px;top:345px;width:160px;height:48px;">铜鼓部件等</div>
+
+        <div class="tree-node leaf-node" style="left:840px;top:60px;width:120px;height:36px;">口</div>
+        <div class="tree-node leaf-node" style="left:840px;top:105px;width:120px;height:36px;">孔</div>
+        <div class="tree-node leaf-node" style="left:840px;top:150px;width:120px;height:36px;">器身等</div>
+
+        <div class="tree-node leaf-node" style="left:840px;top:208px;width:120px;height:36px;">舞</div>
+        <div class="tree-node leaf-node" style="left:840px;top:253px;width:120px;height:36px;">甬</div>
+        <div class="tree-node leaf-node" style="left:840px;top:298px;width:120px;height:36px;">枚等</div>
+
+        <div class="tree-node leaf-node" style="left:840px;top:340px;width:120px;height:36px;">鼓面</div>
+        <div class="tree-node leaf-node" style="left:840px;top:385px;width:120px;height:36px;">鼓身</div>
+        <div class="tree-node leaf-node" style="left:840px;top:430px;width:120px;height:36px;">鼓足等</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

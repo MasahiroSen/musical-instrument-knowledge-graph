@@ -1,0 +1,5254 @@
+{
+  "data_files": {
+    "json_count": 32,
+    "xlsx_count": 32,
+    "json_paths": [
+      "处理完数据\\NER+RE标注结果\\10_山东_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\11_湖南_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\12_内蒙古_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\13_河北_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\1_湖北_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\2_北京_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\3_天津_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\3_陕西_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\4_上海_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\4_江苏_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\5_四川_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\6_河南_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\7_甘肃_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\8_新疆_LabelStudio_按器物导入.json",
+      "处理完数据\\NER+RE标注结果\\9_山西_LabelStudio_按器物导入.json",
+      "处理完数据\\北京卷体鸣.json",
+      "处理完数据\\提取\\json修订结果\\10_山东_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\11_湖南_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\12_内蒙古_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\13_河北_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\1_湖北_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\2_北京_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\3_天津_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\3_陕西_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\4_上海_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\4_江苏_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\5_四川_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\6_河南_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\7_甘肃_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\8_新疆_LabelStudio_按器物导入.json",
+      "处理完数据\\提取\\json修订结果\\9_山西_LabelStudio_按器物导入.json",
+      "处理完数据\\湖北卷体鸣.json"
+    ],
+    "xlsx_paths": [
+      "处理完数据\\提取\\xlsx筛选结果\\10_山东_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\11_湖南_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\12_内蒙古_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\13_河北_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\1_湖北_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\2_北京_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\3_天津_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\3_陕西_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\4_上海_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\4_江苏_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\5_四川_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\6_河南_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\7_甘肃_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\8_新疆_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx筛选结果\\9_山西_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\10_山东_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\11_湖南_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\12_内蒙古_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\13_河北_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\15_广东_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\16_福建_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\1_湖北_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\2_北京_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\3_天津_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\3_陕西_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\4_上海_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\4_江苏_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\5_四川_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\6_河南_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\7_甘肃_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\8_新疆_LabelStudio_按器物导入.xlsx",
+      "处理完数据\\提取\\xlsx结果\\9_山西_LabelStudio_按器物导入.xlsx"
+    ]
+  },
+  "labelstudio": {
+    "task_count": 2435,
+    "annotated_task_count": 275,
+    "data_fields": {
+      "text": 275
+    },
+    "entity_counts": {
+      "乐器": 282,
+      "出土地点": 105,
+      "机构": 51,
+      "历史时期": 28,
+      "数据属性": 1482,
+      "乐器部件": 1321,
+      "材质": 54,
+      "文献": 6,
+      "纹饰": 521,
+      "保存状况": 136,
+      "铭文": 158,
+      "人物": 30,
+      "田野号": 1
+    },
+    "relation_counts": {
+      "全长": 59,
+      "有间距": 33,
+      "有直径": 219,
+      "形状说明": 387,
+      "全重": 74,
+      "全高": 88,
+      "全体厚度": 26,
+      "有长度": 159,
+      "有宽度": 145,
+      "有高度": 67,
+      "全宽": 21,
+      "尺寸说明": 11,
+      "全径": 73,
+      "有厚度": 60,
+      "有数量": 46,
+      "relation": 3
+    },
+    "entity_examples": {
+      "乐器": [
+        "贾湖骨笛",
+        "河姆渡骨哨",
+        "庙底沟陶钟",
+        "口",
+        "民和阳山陶鼓",
+        "永登乐山坪彩陶鼓",
+        "琉璃阁陶埙",
+        "韶埙"
+      ],
+      "出土地点": [
+        "河南舞阳贾湖遗址",
+        "浙江余姚河姆渡遗址",
+        "河南陕县庙底沟",
+        "陕西长安斗门镇遗址",
+        "青海民和阳山第 23 号墓",
+        "甘肃兰州永登乐山坪遗址",
+        "河南辉县琉璃阁第 150 号殷墓",
+        "山西夏县东下冯遗址"
+      ],
+      "机构": [
+        "河南省文物研究所",
+        "浙江省博物馆",
+        "中国科学院考古研究所",
+        "青海省文物管理处",
+        "甘肃省博物馆",
+        "中国科学院考古研究所",
+        "山西省文物工作委员会",
+        "故宫博物院"
+      ],
+      "历史时期": [
+        "新石器时代",
+        "马家窑文化的半山～马厂过渡时期",
+        "商代中期",
+        "唐代",
+        "战国",
+        "商晚期",
+        "西周",
+        "西周中期"
+      ],
+      "数据属性": [
+        "20.4",
+        "1.6~1.7",
+        "0.3",
+        "细长管状,横断面呈不规则圆形,两端微上翘,一端略粗",
+        "6.1~11.8 ",
+        "略弧曲",
+        "圆形或椭圆形",
+        "0.1"
+      ],
+      "乐器部件": [
+        "孔",
+        "孔",
+        "体",
+        "器身",
+        "孔",
+        "甬",
+        "孔",
+        "器身"
+      ],
+      "材质": [
+        "细泥红陶",
+        "泥质红陶",
+        "泥质红陶",
+        "细泥",
+        "细质沙岩",
+        "细石",
+        "页岩石质",
+        "青铜"
+      ],
+      "文献": [
+        "斗门镇陶钟",
+        "“史”",
+        "《中国乐器图志》图 245, 轻工业出版社 1987 年版",
+        "《秭归天灯堡虎头甬扁钟》",
+        "《秭归天灯堡扁钟》",
+        "《钟祥显陵卫小铓锣》"
+      ],
+      "纹饰": [
+        "泥质灰陶",
+        "大锯齿纹饰",
+        "细泥",
+        "金云龙戏珠纹",
+        "金云龙纹",
+        "虎纹",
+        "云纹",
+        "细旋砣纹"
+      ],
+      "保存状况": [
+        "出土时残缺部分，已经修复完整",
+        "表面光滑但不平整,微有磨伤",
+        "青釉瓷埙保存基本完好",
+        "第9磬出土时断裂,已修复粘合",
+        "两组石磬磨制光滑, 惜均断裂, 虽经修复, 今又断开",
+        "此组编磬均有磕伤,有2件断裂又经粘合",
+        "保存完好",
+        "保存完好"
+      ],
+      "铭文": [
+        "“命司乐作太室埙”",
+        "“妊冉(或释竹)入石”",
+        "“永驭”、“夭余”、“永余”",
+        "“古先右六”、“介钟右八”",
+        "“古先齐屋左十”",
+        "“子舆有言，金声玉振。一虞无双，九成递进。 准今酌古，既制镈钟。磬不可阙，条理始终。 和阗我疆，玉山是矗。依度采取，以命磬叔。 审音协律，咸备中和。泗滨同拊，其质则过。 图经所传，浮岳泾水。谁诚见之，鸣球允此。 法天則地，股二鼓三。依我绎如，兽舞鸾髏。 考乐维時，乾禧祖德。翼翼绳承，抚是万国。 益凛保黍，启域伐功。敬识岁吉，辛巳乾隆。 乾隆御制。” ",
+        "子輿有言金聲玉振一 虞無雙九成遞進準今 酌古既製鍾鐘磬不可 閩係理始終和闕我疆 玉山是矗依度采取以 命磬叔審音協律咸備 中和泗濱同拊其質則 過圖經所傳浮嶽涇水 誰誠見之鳴球允此法 地股二鼓三依我繹如 天則 歡舞驚鬢考樂維時 乾禧 祖德翼翼繩承撫是萬國益 凜保泰敢或伐功敬識 歲吉辛巳乾隆 乾隆御製",
+        "“大清乾隆二十有六年岁在辛巳冬十一月乙未朔越九日癸卯琢成”"
+      ],
+      "人物": [
+        "洪昇",
+        "倪元璐",
+        "唐文宗",
+        "孔姓农民",
+        "农民",
+        "乡民",
+        "农民",
+        "农民"
+      ],
+      "田野号": [
+        "M9：65"
+      ]
+    },
+    "relation_examples": {
+      "全长": [
+        {
+          "source_label": "乐器",
+          "source_text": "贾湖骨笛",
+          "target_label": "数据属性",
+          "target_text": "20.4"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "河姆渡骨哨",
+          "target_label": "数据属性",
+          "target_text": "6.1~11.8 "
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "民和阳山陶鼓",
+          "target_label": "数据属性",
+          "target_text": "37.4"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "永登乐山坪彩陶鼓",
+          "target_label": "数据属性",
+          "target_text": "36.9"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "东下冯石磬",
+          "target_label": "数据属性",
+          "target_text": "69.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "虎纹石磬",
+          "target_label": "数据属性",
+          "target_text": "82.6"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "妊冉入石石磬",
+          "target_label": "数据属性",
+          "target_text": "45.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "喷呐",
+          "target_label": "数据属性",
+          "target_text": "通长 57.2"
+        }
+      ],
+      "有间距": [
+        {
+          "source_label": "乐器部件",
+          "source_text": "孔",
+          "target_label": "数据属性",
+          "target_text": "1.6~1.7"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "前面3孔",
+          "target_label": "数据属性",
+          "target_text": "2～2.5"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "后面2孔",
+          "target_label": "数据属性",
+          "target_text": "2.5"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "铣",
+          "target_label": "数据属性",
+          "target_text": "25.9"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "两截",
+          "target_label": "数据属性",
+          "target_text": "3厘米"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "两截",
+          "target_label": "数据属性",
+          "target_text": "直径1.4"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "膜孔",
+          "target_label": "数据属性",
+          "target_text": "6.7"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "六孔",
+          "target_label": "数据属性",
+          "target_text": "6.8"
+        }
+      ],
+      "有直径": [
+        {
+          "source_label": "乐器部件",
+          "source_text": "孔",
+          "target_label": "数据属性",
+          "target_text": "0.3"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "大口",
+          "target_label": "数据属性",
+          "target_text": "23.4"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "小口",
+          "target_label": "数据属性",
+          "target_text": "12.4"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "大口",
+          "target_label": "数据属性",
+          "target_text": "29.2"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "小口",
+          "target_label": "数据属性",
+          "target_text": "9.3"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "腹",
+          "target_label": "数据属性",
+          "target_text": "5.9"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "底",
+          "target_label": "数据属性",
+          "target_text": "2.6"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "吹孔",
+          "target_label": "数据属性",
+          "target_text": "1.0"
+        }
+      ],
+      "形状说明": [
+        {
+          "source_label": "乐器部件",
+          "source_text": "体",
+          "target_label": "数据属性",
+          "target_text": "细长管状,横断面呈不规则圆形,两端微上翘,一端略粗"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "器身",
+          "target_label": "数据属性",
+          "target_text": "略弧曲"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "孔",
+          "target_label": "数据属性",
+          "target_text": "圆形或椭圆形"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "口",
+          "target_label": "数据属性",
+          "target_text": "椭圆形"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "甬",
+          "target_label": "数据属性",
+          "target_text": "扁圆柱形"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "器身",
+          "target_label": "数据属性",
+          "target_text": "一面残缺近半,一面略残一角"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "甬",
+          "target_label": "数据属性",
+          "target_text": "圆柱形实心"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "腹",
+          "target_label": "数据属性",
+          "target_text": "中空"
+        }
+      ],
+      "全重": [
+        {
+          "source_label": "乐器",
+          "source_text": "庙底沟陶钟",
+          "target_label": "数据属性",
+          "target_text": "0.1"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "虎纹石磬",
+          "target_label": "数据属性",
+          "target_text": "23.3"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "弦纹铣",
+          "target_label": "数据属性",
+          "target_text": "1.3"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "兽面纹大铙",
+          "target_label": "数据属性",
+          "target_text": "82.5"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "兽面纹大铙",
+          "target_label": "数据属性",
+          "target_text": "67.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "蠡龙纹钟",
+          "target_label": "数据属性",
+          "target_text": "2.5 "
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "连平惠阳甬钟",
+          "target_label": "数据属性",
+          "target_text": "11.6"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "蟠夔纹钟",
+          "target_label": "数据属性",
+          "target_text": "1.8"
+        }
+      ],
+      "全高": [
+        {
+          "source_label": "文献",
+          "source_text": "斗门镇陶钟",
+          "target_label": "数据属性",
+          "target_text": "12.5"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "韶埙",
+          "target_label": "数据属性",
+          "target_text": "9.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "太室埙",
+          "target_label": "数据属性",
+          "target_text": "10.5"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "青釉瓷埙",
+          "target_label": "数据属性",
+          "target_text": "6.4"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "红漆描金云龙纹埙",
+          "target_label": "数据属性",
+          "target_text": "8.1"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "东下冯石磬",
+          "target_label": "数据属性",
+          "target_text": "27.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "虎纹石磬",
+          "target_label": "数据属性",
+          "target_text": "42.5"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "兽面纹大铙",
+          "target_label": "数据属性",
+          "target_text": "69.0"
+        }
+      ],
+      "全体厚度": [
+        {
+          "source_label": "文献",
+          "source_text": "斗门镇陶钟",
+          "target_label": "数据属性",
+          "target_text": "0.4～1.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "东下冯石磬",
+          "target_label": "数据属性",
+          "target_text": "9.5"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "虎纹石磬",
+          "target_label": "数据属性",
+          "target_text": "3.4"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "妊冉入石石磬",
+          "target_label": "数据属性",
+          "target_text": "3.2"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "小者",
+          "target_label": "数据属性",
+          "target_text": "厚 0.3 厘米"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "手鼓",
+          "target_label": "数据属性",
+          "target_text": "框厚7.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "紫檀拍板",
+          "target_label": "数据属性",
+          "target_text": "厚 1.2 厘米"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "大圣遗音琴",
+          "target_label": "数据属性",
+          "target_text": "厚5.0"
+        }
+      ],
+      "有长度": [
+        {
+          "source_label": "乐器部件",
+          "source_text": "甬",
+          "target_label": "数据属性",
+          "target_text": "5.6"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "下口",
+          "target_label": "数据属性",
+          "target_text": "9.4"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "柄",
+          "target_label": "数据属性",
+          "target_text": "23.8"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "铣",
+          "target_label": "数据属性",
+          "target_text": "44.7"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "铣",
+          "target_label": "数据属性",
+          "target_text": "49.7"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "音脊",
+          "target_label": "数据属性",
+          "target_text": "4.5"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "舞",
+          "target_label": "数据属性",
+          "target_text": "21.4"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "穿钉",
+          "target_label": "数据属性",
+          "target_text": "100"
+        }
+      ],
+      "有宽度": [
+        {
+          "source_label": "乐器部件",
+          "source_text": "下口",
+          "target_label": "数据属性",
+          "target_text": "5.3"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "舞",
+          "target_label": "数据属性",
+          "target_text": "16.2"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "穿钉",
+          "target_label": "数据属性",
+          "target_text": "6"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "钮",
+          "target_label": "数据属性",
+          "target_text": "钮宽 3.0"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "肩",
+          "target_label": "数据属性",
+          "target_text": "肩宽38.4×35.7"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "钮",
+          "target_label": "数据属性",
+          "target_text": "钮宽 40.9"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "钮",
+          "target_label": "数据属性",
+          "target_text": "钮宽 18.5"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "钮",
+          "target_label": "数据属性",
+          "target_text": "钮宽20.3"
+        }
+      ],
+      "有高度": [
+        {
+          "source_label": "乐器部件",
+          "source_text": "足",
+          "target_label": "数据属性",
+          "target_text": "0.6"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "钮",
+          "target_label": "数据属性",
+          "target_text": "105"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "悬挂构件",
+          "target_label": "数据属性",
+          "target_text": "120"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "穿钉",
+          "target_label": "数据属性",
+          "target_text": "14"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "钮",
+          "target_label": "数据属性",
+          "target_text": "钮高 3.6"
+        },
+        {
+          "source_label": "保存状况",
+          "source_text": "钮",
+          "target_label": "数据属性",
+          "target_text": "钮高 15.2"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "钮",
+          "target_label": "数据属性",
+          "target_text": "钮高 7.2"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "钮",
+          "target_label": "数据属性",
+          "target_text": "钮高10.8"
+        }
+      ],
+      "全宽": [
+        {
+          "source_label": "乐器",
+          "source_text": "妊冉入石石磬",
+          "target_label": "数据属性",
+          "target_text": "8.5"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "云锣",
+          "target_label": "数据属性",
+          "target_text": "宽54.5厘米"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "一架",
+          "target_label": "数据属性",
+          "target_text": "宽 40.3 厘米"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "二架",
+          "target_label": "数据属性",
+          "target_text": "宽 40.9"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "蒙古角",
+          "target_label": "数据属性",
+          "target_text": "宽10.5厘米"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "洪昇紫檀拍板",
+          "target_label": "数据属性",
+          "target_text": "上宽 4.9"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "洪昇紫檀拍板",
+          "target_label": "数据属性",
+          "target_text": "下宽 5.6 厘米"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "紫檀拍板",
+          "target_label": "数据属性",
+          "target_text": "上宽 8.0"
+        }
+      ],
+      "尺寸说明": [
+        {
+          "source_label": "乐器部件",
+          "source_text": "口",
+          "target_label": "数据属性",
+          "target_text": "内凹呈弧形"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "器体",
+          "target_label": "数据属性",
+          "target_text": "扁筒状，横截面呈椭圆形，两侧起凸棱"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "铵锣",
+          "target_label": "数据属性",
+          "target_text": "突起部分径 8.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "云锣",
+          "target_label": "数据属性",
+          "target_text": "外深皆2.0厘米"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "蒙古角",
+          "target_label": "数据属性",
+          "target_text": "长76.0"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "束腰",
+          "target_label": "数据属性",
+          "target_text": "周长19.5"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "束腰",
+          "target_label": "数据属性",
+          "target_text": "穗长12.5"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "纳音",
+          "target_label": "数据属性",
+          "target_text": "深1.0厘米"
+        }
+      ],
+      "全径": [
+        {
+          "source_label": "乐器",
+          "source_text": "万家坝铜鼓",
+          "target_label": "数据属性",
+          "target_text": "面径 47.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "西林普驮铜鼓",
+          "target_label": "数据属性",
+          "target_text": "面径 72.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "飞鸟纹铜鼓",
+          "target_label": "数据属性",
+          "target_text": "面径 71.5"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "鹭鸟纹六蛙铜鼓",
+          "target_label": "数据属性",
+          "target_text": "面径76.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "双旗带纹铜鼓",
+          "target_label": "数据属性",
+          "target_text": "面径 46.8"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "足",
+          "target_label": "数据属性",
+          "target_text": "足径 47.0 厘米"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "十二生肖纹铜鼓",
+          "target_label": "数据属性",
+          "target_text": "面径 51.0"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "万家坝型铜鼓",
+          "target_label": "数据属性",
+          "target_text": "面径 48.5"
+        }
+      ],
+      "有厚度": [
+        {
+          "source_label": "乐器部件",
+          "source_text": "握",
+          "target_label": "数据属性",
+          "target_text": "厚度 0.1"
+        },
+        {
+          "source_label": "数据属性",
+          "source_text": "握",
+          "target_label": "数据属性",
+          "target_text": "厚度0.2"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "握",
+          "target_label": "数据属性",
+          "target_text": "厚度 0.3"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "握",
+          "target_label": "数据属性",
+          "target_text": "厚度0.2"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "握",
+          "target_label": "数据属性",
+          "target_text": "厚度 0.2"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "握",
+          "target_label": "数据属性",
+          "target_text": "厚度0.2"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "握",
+          "target_label": "数据属性",
+          "target_text": "厚度 0.3"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "孔",
+          "target_label": "数据属性",
+          "target_text": "厚0.2厘米"
+        }
+      ],
+      "有数量": [
+        {
+          "source_label": "乐器",
+          "source_text": "宣德铜钹",
+          "target_label": "数据属性",
+          "target_text": "(2 件)"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "藏文铜钹",
+          "target_label": "数据属性",
+          "target_text": "1 副"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "错银团寿龙纹铜钹",
+          "target_label": "数据属性",
+          "target_text": "2件"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "云锣",
+          "target_label": "数据属性",
+          "target_text": "4 架"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "嵌银唢呐",
+          "target_label": "数据属性",
+          "target_text": "2 件"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "音孔",
+          "target_label": "数据属性",
+          "target_text": "8 个"
+        },
+        {
+          "source_label": "乐器",
+          "source_text": "银筒钦",
+          "target_label": "数据属性",
+          "target_text": "2件"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "后出音孔",
+          "target_label": "数据属性",
+          "target_text": "2个"
+        }
+      ],
+      "relation": [
+        {
+          "source_label": "乐器",
+          "source_text": "云锣",
+          "target_label": "数据属性",
+          "target_text": "外径皆为11.3"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "承露",
+          "target_label": "数据属性",
+          "target_text": "弦孔距2.0厘米"
+        },
+        {
+          "source_label": "乐器部件",
+          "source_text": "凤沼",
+          "target_label": "数据属性",
+          "target_text": "长方形"
+        }
+      ]
+    },
+    "per_file": [
+      {
+        "file": "处理完数据\\NER+RE标注结果\\10_山东_LabelStudio_按器物导入.json",
+        "tasks": 88,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\11_湖南_LabelStudio_按器物导入.json",
+        "tasks": 220,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\12_内蒙古_LabelStudio_按器物导入.json",
+        "tasks": 31,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\13_河北_LabelStudio_按器物导入.json",
+        "tasks": 19,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\1_湖北_LabelStudio_按器物导入.json",
+        "tasks": 138,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\2_北京_LabelStudio_按器物导入.json",
+        "tasks": 107,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\3_天津_LabelStudio_按器物导入.json",
+        "tasks": 13,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\3_陕西_LabelStudio_按器物导入.json",
+        "tasks": 67,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\4_上海_LabelStudio_按器物导入.json",
+        "tasks": 148,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\4_江苏_LabelStudio_按器物导入.json",
+        "tasks": 57,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\5_四川_LabelStudio_按器物导入.json",
+        "tasks": 89,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\6_河南_LabelStudio_按器物导入.json",
+        "tasks": 54,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\7_甘肃_LabelStudio_按器物导入.json",
+        "tasks": 7,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\8_新疆_LabelStudio_按器物导入.json",
+        "tasks": 3,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\NER+RE标注结果\\9_山西_LabelStudio_按器物导入.json",
+        "tasks": 39,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\北京卷体鸣.json",
+        "tasks": 179,
+        "entity_labels": {
+          "乐器": 186,
+          "出土地点": 45,
+          "机构": 49,
+          "历史时期": 26,
+          "数据属性": 1049,
+          "乐器部件": 712,
+          "材质": 39,
+          "文献": 3,
+          "纹饰": 221,
+          "保存状况": 55,
+          "铭文": 147,
+          "人物": 3
+        },
+        "relation_labels": {
+          "全长": 57,
+          "有间距": 33,
+          "有直径": 134,
+          "形状说明": 277,
+          "全重": 34,
+          "全高": 44,
+          "全体厚度": 21,
+          "有长度": 133,
+          "有宽度": 132,
+          "有高度": 44,
+          "全宽": 14,
+          "尺寸说明": 10,
+          "全径": 38,
+          "有厚度": 60,
+          "有数量": 11,
+          "relation": 3
+        }
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\10_山东_LabelStudio_按器物导入.json",
+        "tasks": 88,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\11_湖南_LabelStudio_按器物导入.json",
+        "tasks": 220,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\12_内蒙古_LabelStudio_按器物导入.json",
+        "tasks": 31,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\13_河北_LabelStudio_按器物导入.json",
+        "tasks": 19,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\1_湖北_LabelStudio_按器物导入.json",
+        "tasks": 138,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\2_北京_LabelStudio_按器物导入.json",
+        "tasks": 107,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\3_天津_LabelStudio_按器物导入.json",
+        "tasks": 13,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\3_陕西_LabelStudio_按器物导入.json",
+        "tasks": 67,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\4_上海_LabelStudio_按器物导入.json",
+        "tasks": 148,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\4_江苏_LabelStudio_按器物导入.json",
+        "tasks": 57,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\5_四川_LabelStudio_按器物导入.json",
+        "tasks": 89,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\6_河南_LabelStudio_按器物导入.json",
+        "tasks": 54,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\7_甘肃_LabelStudio_按器物导入.json",
+        "tasks": 7,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\8_新疆_LabelStudio_按器物导入.json",
+        "tasks": 3,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\提取\\json修订结果\\9_山西_LabelStudio_按器物导入.json",
+        "tasks": 39,
+        "entity_labels": {},
+        "relation_labels": {}
+      },
+      {
+        "file": "处理完数据\\湖北卷体鸣.json",
+        "tasks": 96,
+        "entity_labels": {
+          "乐器": 96,
+          "出土地点": 60,
+          "历史时期": 2,
+          "保存状况": 81,
+          "材质": 15,
+          "乐器部件": 609,
+          "纹饰": 300,
+          "数据属性": 433,
+          "田野号": 1,
+          "铭文": 11,
+          "人物": 27,
+          "机构": 2,
+          "文献": 3
+        },
+        "relation_labels": {
+          "全高": 44,
+          "形状说明": 110,
+          "有直径": 85,
+          "全体厚度": 5,
+          "有数量": 35,
+          "全重": 40,
+          "尺寸说明": 1,
+          "有宽度": 13,
+          "有长度": 26,
+          "全长": 2,
+          "全径": 35,
+          "全宽": 7,
+          "有高度": 23
+        }
+      }
+    ]
+  },
+  "xlsx": [
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\10_山东_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 89,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\11_湖南_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 221,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\12_内蒙古_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 32,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\13_河北_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 20,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\1_湖北_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 244,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\2_北京_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 205,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\3_天津_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 19,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\3_陕西_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 68,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\4_上海_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 164,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\4_江苏_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 96,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\5_四川_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 90,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\6_河南_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 55,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\7_甘肃_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 8,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\8_新疆_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 4,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx筛选结果\\9_山西_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 40,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\10_山东_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 195,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\11_湖南_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 275,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\12_内蒙古_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 164,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\13_河北_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 80,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\15_广东_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 173,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\16_福建_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 204,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\1_湖北_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 244,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\2_北京_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 205,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\3_天津_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 19,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\3_陕西_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 95,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\4_上海_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 164,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\4_江苏_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 96,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\5_四川_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 191,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\6_河南_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 144,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\7_甘肃_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 78,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\8_新疆_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 23,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    },
+    {
+      "file": "处理完数据\\提取\\xlsx结果\\9_山西_LabelStudio_按器物导入.xlsx",
+      "sheet": "抽取结果",
+      "max_row": 140,
+      "max_column": 15,
+      "columns": [
+        "record_id",
+        "器物名称",
+        "乐器类型",
+        "数量",
+        "时代",
+        "机构",
+        "编号",
+        "考古资料",
+        "出土时间",
+        "移交时间",
+        "出土地点",
+        "原藏机构",
+        "音乐性能",
+        "文献",
+        "形制纹饰"
+      ]
+    }
+  ],
+  "xlsx_records": {
+    "source": "处理完数据/提取/xlsx筛选结果",
+    "file_count": 15,
+    "record_count": 1080,
+    "columns": {
+      "record_id": 15,
+      "器物名称": 15,
+      "乐器类型": 15,
+      "数量": 15,
+      "时代": 15,
+      "机构": 15,
+      "编号": 15,
+      "考古资料": 15,
+      "出土时间": 15,
+      "移交时间": 15,
+      "出土地点": 15,
+      "原藏机构": 15,
+      "音乐性能": 15,
+      "文献": 15,
+      "形制纹饰": 15
+    },
+    "records_by_volume": {
+      "10_山东": 88,
+      "11_湖南": 220,
+      "12_内蒙古": 31,
+      "13_河北": 19,
+      "1_湖北": 138,
+      "2_北京": 107,
+      "3_天津": 13,
+      "3_陕西": 67,
+      "4_上海": 148,
+      "4_江苏": 57,
+      "5_四川": 89,
+      "6_河南": 54,
+      "7_甘肃": 7,
+      "8_新疆": 3,
+      "9_山西": 39
+    },
+    "instrument_type_counts": {
+      "铙": 117,
+      "钲": 70,
+      "句鑃": 15,
+      "镈": 96,
+      "甬钟": 208,
+      "钮钟": 139,
+      "錞于": 101,
+      "铜鼓": 84,
+      "锣": 32,
+      "板": 8,
+      "扁钟": 80,
+      "钹": 53,
+      "钟": 75,
+      "木鱼": 2
+    },
+    "period_counts": {
+      "商代晚期": 23,
+      "商代后期": 1,
+      "商": 18,
+      "春秋中期": 18,
+      "战国": 226,
+      "西汉初期": 2,
+      "春秋后期约在春秋后期": 1,
+      "春秋": 71,
+      "春秋晚期": 67,
+      "战国早期": 30,
+      "战国早期约在战国早期": 1,
+      "战国中期": 12,
+      "北宋": 3,
+      "西周": 29,
+      "西周晚期": 55,
+      "西周末春秋初": 1,
+      "东周": 11,
+      "春秋早期偏晚（约前650年前后）": 2,
+      "西汉": 19,
+      "明清": 48,
+      "清乾隆二十六年": 1,
+      "西周后期": 1,
+      "春秋应在春秋中期": 1,
+      "春秋晚期偏早（前570~前560）": 1,
+      "春秋的6号墓，墓葬保存尚好，为土坑竖穴墓，重椁单棺，早年被盗，所剩主要为陶器，有鼎、簋、豆、罐等；铜器除了编钟外，尚有提链壶。编钟出土时位于棺北侧的二层台上，由大至小、自东而西依次排列，挂于木质钟架上。钟架东侧有长条形木器，已朽，长约120、宽约22厘米，估计为琴。二层台的东北角处，有一木质朽物，可能为鼓之残骸": 1,
+      "战国晚期": 7,
+      "清康熙五十八年": 1,
+      "东汉": 19,
+      "宋": 23,
+      "清乾隆": 1,
+      "汉": 24,
+      "隋唐": 4,
+      "商代晚期亦应相近。单位：厘米千克通高 48.4 舞修 25.2 铙间 32.4 正鼓厚 1.3 甬长 18.9 舞广 15.1 鼓间 20.5 铙长 29.0 甬上径 8.8 甬下径 6.8 中长 26.8 重量 18.8": 1,
+      "商代晚期的文化特征，未见西周遗物。铙既出土于商代文化层中，说明铙窖藏的年代应与遗址的年代基本相同或稍晚。著名的商代四羊方尊出土地点位于此处西边约 250 米处": 1,
+      "商代末期": 3,
+      "商末周初": 1,
+      "西周早期属西周早期前段": 1,
+      "西周早期": 39,
+      "西周早期应在西周早期": 1,
+      "西周中期": 45,
+      "元至元五年(1339)": 1,
+      "清乾隆二年(1737)": 1,
+      "西周早期约在西周早期后段": 1,
+      "西周早中期": 1,
+      "西周中期偏早": 2,
+      "西周厉王时期郭沫若定在西周厉王时期，说“本钟与虢叔钟相去必不甚远也”，这是正确的。其器形与纹饰和虢叔钟相同，只有篆间的纹饰有异，士父钟上的环带纹和重环纹见于厉王时的大克鼎、小克鼎及衮盘等器上，双头兽纹则见于厉王时的师丞钟，故其为厉王时器无疑，因而又为研究西周铜器增加了一件标准器物。从其器形、铭文风格看，士父钟原来应铸自陕西周原或其附近地区。何时出土不详。清代曾为汉阳叶氏所藏。清人吴大澂在《窓斋集古录释文賸稿》中说：“右叔氏钟（指士父钟之一——笔者注）旧为汉阳叶氏所藏，今不知所在。”《窓斋集古录》所用拓片旁盖有“叶氏所藏”的朱文印章，说明吴大澂所用拓片即为叶氏所拓。此钟曾有很长一段时间不知去向，今从湖南省博物馆藏品中发现": 1,
+      "春秋早期": 15,
+      "西汉文帝十二年(前 168)": 1,
+      "春秋初期": 1,
+      "战国至西汉": 2,
+      "元至顺二年(1331)": 1,
+      "战国的文化遗存》,《文物》1958年第1期": 1,
+      "战国应也在战国。此类钲仅见于湘西、湘北地区": 1,
+      "宋元": 3,
+      "元明": 1,
+      "唐": 12,
+      "元顺帝至元六年(1340)": 1,
+      "明": 22,
+      "清末": 4,
+      "清": 35,
+      "辽": 4,
+      "金": 3,
+      "明宣德年间": 3,
+      "元": 4,
+      "战国晚期也应在此时。墓中出土的大批仿铜陶编钟、编镈和编磬等，从侧面反映了战国晚期青铜礼乐制度的衰落": 1,
+      "北朝": 1,
+      "公元前 313 年": 1,
+      "战国晚期为战国晚期": 3,
+      "东魏": 1,
+      "宋金": 1,
+      "清·雍正（1734）": 1,
+      "春秋晚期或战国早期": 1,
+      "周": 4,
+      "西周末年": 1,
+      "西周中晚期": 3,
+      "东周应与之相当": 1,
+      ".战国": 1,
+      "秦汉": 1,
+      "商也应一致；只是崇阳铜鼓更显古朴、粗犷，其直角形鼓足比起双鸟饕餮纹铜鼓的兽首空足来亦更为典重。从安阳侯家庄西北岗殷代陵墓区1217号大墓西墓道的蟒皮鼓架看，其“鼓横置，鼓腹桶状，双面蟒皮，鼓身可以看出清晰的饕餮面。鼓架也有大型饕餮作为装饰”这种形制，似为崇阳铜鼓之母本。崇阳铜鼓应为商代器物": 1,
+      "东汉～南朝": 1,
+      "南朝末～中唐": 1,
+      "南宋": 2,
+      "宋～明": 1,
+      "新石器遗址的仰韶文化堆积层。年代约为公元前 3900 年左右": 1,
+      "新石器": 1,
+      "商后期": 1,
+      "商晚期": 2,
+      "西周为西周": 1,
+      "春秋早期为西周晚期到东周早期": 1,
+      "春秋中晚期": 5,
+      "东汉定为东汉": 1,
+      "清战国东汉": 1,
+      "战国定为战国": 2,
+      "春秋较早的一件，而以顶盘上的方穿代钮，亦仅此一例": 1,
+      "汉亦相当，定为汉器": 1,
+      "约战国前期": 1,
+      "唐宋之间": 1,
+      "清风格，可能是洪昇自己使用的乐器": 1,
+      "商应为商代晚期。此铙甬上部有残。重25.0千克。单位：厘米通高48.5 舞修27.2 铣长30.5 中长28.2 甬长8.6 舞广18.6 铣间35.5 鼓间24.0 甬上径8.3 甬下径7.5 壁厚1.3": 1,
+      "商应为商代晚期。此铙原系一套三件，传世仅两件，另一件在日本。该铙重0.36千克。单位：厘米通高11.4 舞修6.1 铣长7.9 中长6.8 甬长3.6 舞广4.2 铣间9.4 鼓间4.8 甬上径2.8 甬下径2.4 壁厚0.3": 1,
+      "西周编钟铭文的排列形式》，《中国考古学研究》（夏鼐先生考古五十年纪念论文集），1986年第5版。逆钟尺寸表单位：厘米千克编号通高重量中长钲长舞甬备注修广长上径下径 1号 58.8 29.0 32.2 23.2 26.9 21.6 20.1 6.2 7.8 2号 55.8 26.8 30.5 20.6 25.2 20.5 18.3 5.6 7.4 两铣内铸阴槽2条 3号 54.2 26.8 29.3 21.0 24.3 19.9 18.0 5.1 7.2(甬略残)4号 50.0 25.8 28.1 19.5 23.4 19.2 17.1 5.1 7.0 编号正鼓侧鼓厚铣枚厚间径长间径长数(个)形 1号(槽)1.1 25.4(槽)0.9 38.6 31.6 3.4 36 二层台 2号 1.3 23.3 1.6 37.8 31.9 3.7 36 二层台 3号 1.2 22.8(槽)1.0 35.6 29.7 2.8 36 二层台 4号 1.3 20.9 1.7 33.6 28.6 2.8 36 二层台图 1· 1· 6 克钟": 1,
+      "元明应在元或明": 1,
+      "西周早期约当西周康、昭之世。编钟的应与此相当,是目前出土年代最早的一组西周编钟": 1,
+      "西周早期可以定在昭、穆之世，编钟的亦应与此相当": 1,
+      "西周恭王": 1,
+      "西周厉王": 1,
+      "春秋前期": 4,
+      "西汉前期": 3,
+      "西汉早期": 2,
+      "元至正元年(1341)": 1,
+      "秦": 3,
+      "战国后期": 1,
+      "战国时期": 1,
+      "金并在殿台周围发现不少宋金时期的墓葬": 1,
+      "春秋青铜器的纹饰而有所变化，这一变化充分形成了地方特色。不仅如此，在龙纹沿边的两侧，各有一道在越器上常见的刀形纹，刀形纹是吴越地区青铜器纹饰的特点之一，而在其它各地青铜器上是找不到的。在铙的旋部饰耳形纹，这种纹饰在中原地区商周青铜器中尚未见过，而在浙江长兴出土的簋上，却颇多这种耳形纹。界栏式兽面纹铙出土仅有十几件，大都在湖南省境内，尽管南方其它省市曾出土过一些铙，但界栏式兽面纹铙却从来没有发现过。1983年湖南宁乡月山铺出土一件界栏式兽面纹大铙，高103.5厘米，器重222.5千克，是中国目前发现的最大的青铜铙，而铙上的兽面纹与此铙风格相同。吴越地区土墩墓习惯上不随葬饶这种乐器，但青铜器上的纹饰与铙上的纹饰如此相似，不仅说明它们使用的地域相同，更说明它们使用的也是相同或是相近的。因此，界栏式兽面纹铙的不可能是商代晚期或西周早期，它只能与吴越地区土墩墓的相当，即应为春秋时期": 1,
+      "西周早期至厉王三十三年（前 846 年）间": 1,
+      "春秋早期应在春秋早期。尺寸如下：单位：厘米通高 18.3 舞修 9.3 铣间 11.2 钮高 5.2 舞广 6.9 鼓间 8.1 钮上宽 3.3 中长 11.2 正鼓厚 0.7 钮下宽 4.2 铣长 13.2 侧鼓厚 0.8": 1,
+      "三国器，“黄龙元年”即公元229年。有明确纪年的三国时音乐文物极为罕见，此器可为标准": 1,
+      "南北朝": 2,
+      "元大德九年（1305）": 1,
+      "元至治三年（1323）": 1,
+      "春秋晚期战国早期": 1,
+      "战国晚期战国": 1,
+      "南宋庆元三年（1197）": 2,
+      "南宋庆元四年（1198）": 1,
+      "战国中晚期": 1,
+      "西汉晚期": 2,
+      "春秋早中期的特点，其年代应在春秋中期偏早": 1,
+      "春秋晚期相近的安徽寿县蔡侯墓和湖北随州曾侯乙墓，其社会地位并不逊色": 1,
+      "清光绪元年（1875）": 1,
+      "春秋末期": 2,
+      "战国～汉": 1,
+      "春秋末期属春秋中期的山东沂水刘家店子 1 号墓所出两件镈于形制相近；所出盉与属春秋晚期的安徽寿县蔡侯墓的残盉（89 号）形制相近；墓中的匜、盘、鉴的造型及纹饰风格在春秋晚期十分流行；陶器中的瓮、盆亦具春秋晚期的特征，故此墓所出镈于及其它音乐文物的年代应为春秋末期或略早": 1,
+      "汉魏": 3,
+      "南宋～明": 4,
+      "北宋末年": 3,
+      "五代": 1,
+      "战国为战国。1号墓出土错金编钟14件，编钟穿钉14件，虎头箕虞饰2对4件。铜钲1件，绳纹扁钟1件。另有未确定用途的铜管1件，此管上端为镂空圆球状，顶端有一钮，圆球下接长7厘米的铜管。另有圆筒形器6件，中空，有顶，顶略大于筒体，顶上有钮，长6.5厘米，或为管钟。2号墓出土巴蜀图符铜钲1件，虎钮锌于1件，巴蜀符号扁钟1件。3号墓出土尖顶筒形器1件，内有一穿孔横梁，径3.4厘米；铜管2件，径4.5～4.6厘米，长7.2～8.0厘米": 1,
+      "清光绪二十年（1894年）": 1,
+      "战国器物最多，沿用至两汉，以后则绝少见。本卷收录扁钟 29 件": 1,
+      "春秋战国自战国至西汉。而1949年前在成都购得的一件环钮镈于，其形制、纹饰更接近安徽宿县出土的春秋时期的镈于。四川境内出土的镈于常与扁钟、钲伴出，有的出土于墓葬，有的出土于大石缝或山地里。虎钮镈于与古代巴人的历史文化密切相关，亦有人称之为“巴蜀虎钮镈于”。虎钮镈于盘中立虎，形态生动逼真。盘内绕虎一周刻有各种图符，常见船纹、鱼纹，皆与古代巴人生活、生产方式相关。镈于主要用于战争或祭礼仪式，六朝时已失传": 1,
+      "西汉～六朝": 3,
+      "唐宋": 1,
+      "明宣德": 2,
+      "明宣德五年（1430年）": 1,
+      "东汉上限不能超过西汉，应为东汉之物": 1,
+      "新莽天凤四年（17）": 1,
+      "商代殷墟二期": 1,
+      "商代殷墟四期": 1,
+      "商代殷墟晚期为商代殷墟晚期": 1,
+      "商代殷墟晚期当为商代殷墟晚期": 1,
+      "商代殷墟四期当属商代殷墟四期": 1,
+      "商代殷墟晚期": 2,
+      "商代殷墟三期属于商代殷墟三期偏早阶段": 1,
+      "商代殷墟三期": 1,
+      "为西周晚期": 1,
+      ".春秋晚期": 1,
+      "北宋崇宁三至四年（1104～1105）": 1,
+      "战国早期当为战国。编钟尚存 6 枚，其中 5 枚出土时并列挂在一个仅可辨出痕迹的木架横梁上，横梁北端的钟架立柱及柱墩均已不存。横梁残长 120.0、宽 5.0 厘米。叶县战国时属楚，楚惠王时封诸梁子高于叶，称叶公。而该墓出土遗物均与楚器相同，故该钟当为楚钟": 1,
+      "战国属战国": 1,
+      "清光绪八年（1882）": 1,
+      "清·乾隆": 1,
+      "公元 10～13 世纪": 1,
+      "公元 17～19 世纪": 2,
+      "西周早中期为西周早中期之际穆王前后": 1,
+      "西周晚期相当于西周晚期宣王之世，因此64号墓所出楚器至少将晋楚交往史提早到西周晚期。虽然晋侯邦父的为春秋早期，但编钟应为西周晚期的制作": 1,
+      "春秋中期属春秋中期。M269 方向北偏东 22 度，墓口南北长 5.6、东西宽 4.6、深 7.2 米。葬具一椁二棺。棺外髹朱漆，棺底铺有朱砂。随葬遗物有青铜容器鼎、鬲、敦、方壶、舟、罐、盘、匕等 25 件。乐器有铜编钟 18 件，石编磬 10 件。编钟分为甬钟、钮钟两组，各9件": 1,
+      "春秋中期属春秋中期。M270方向北偏东20度。四壁垂直，口底同大，南北长5.7、东西宽4.44、底深9.9米。葬具为一椁二棺。随葬器物共有170余件。铜容器有鼎、敦、方壶、舟等22件，乐器有铜编钟17件，石磬11件，铜车马器6件，装饰品有玉璜、玉环、玛瑙环、水晶管、琉璃管、料珠等110余件。编钟分为甬钟、钮钟两组": 1,
+      "东周遗址、周代遗址、战国至汉代遗址。墓地出土的编钟、编镈、编磬，均属晋国新田时期，分出于13号墓、1004号墓和5218号墓中，钟磬共计61件。其中镈钟22件，钮钟9件，编磬30件": 1,
+      "春秋的历史及乐悬状况提供了珍贵的资料,但尚未见有音律之测定,钟铭所云子范编钟“用为和钟九堵”,这里仅出了两堵,作何解释,有待进一步研究。形制数据见表52。(资料": 1,
+      "战国为战国初期。形制数据见表55": 1
+    },
+    "institution_counts": {
+      "山东省文物考古研究所": 14,
+      "沂源县文物管理所": 1,
+      "山东省博物馆": 17,
+      "惠民县博物馆": 1,
+      "山东省海阳市博物馆": 1,
+      "齐国故城遗址博物馆": 7,
+      "济南市博物馆": 1,
+      "海阳县博物馆": 2,
+      "烟台市博物馆": 3,
+      "长岛县博物馆": 1,
+      "临沂市博物馆": 4,
+      "滕州市博物馆": 2,
+      "青岛市博物馆": 7,
+      "阳信县博物馆": 2,
+      "诸城市博物馆": 3,
+      "曲阜孔子博物馆": 1,
+      "海阳市博物馆": 4,
+      "山东大学博物馆": 3,
+      "章丘市博物馆": 1,
+      "山东省文物考古研究所、沂水市博物馆": 1,
+      "曲阜孔庙大成殿": 1,
+      "曲阜孔子博物院": 4,
+      "郯城县文物管理处": 1,
+      "淄博市博物馆、齐国故城遗址博物馆": 1,
+      "莒南县文物管理所": 1,
+      "淄博市博物馆": 1,
+      "湖南省博物馆": 173,
+      "长沙市博物馆": 4,
+      "宁乡县文管所": 2,
+      "益阳市文物管理所": 1,
+      "岳阳市文物管理处": 2,
+      "株洲市博物馆": 1,
+      "衡阳市博物馆": 5,
+      "衡南县文管所": 2,
+      "衡阳县文管所": 4,
+      "耒阳市蔡伦纪念馆": 1,
+      "桃江县文管所": 1,
+      "永州市博物馆": 2,
+      "衡山县文管所": 1,
+      "平江县文管所": 1,
+      "岳阳县文管所": 1,
+      "湘西土家族苗族自治州博物馆": 5,
+      "石门县博物馆": 4,
+      "慈利县文管所": 3,
+      "南岳文管处": 1,
+      "桃江县文物管理所": 1,
+      "湘西土家族苗族自治州博物馆;湖南省博物馆": 1,
+      "张家界市永定区文管所": 1,
+      "凤凰县文管所": 2,
+      "临湘市博物馆": 1,
+      "内蒙古博物馆": 24,
+      "喀喇沁旗文管所": 2,
+      "呼和浩特市大召寺": 1,
+      "奈曼旗王府博物馆": 1,
+      "巴林左旗博物馆": 1,
+      "赤峰博物馆": 1,
+      "土默特右旗美岱召": 1,
+      "邯郸市文物处": 1,
+      "河北省文物研究所": 8,
+      "河北省博物馆": 5,
+      "邯郸市文物保护研究所": 1,
+      "中国社会科学院考古研究所邺城考古工作队": 1,
+      "邯郸市博物馆": 2,
+      "承德普宁寺": 1,
+      "荆州博物馆": 9,
+      "武昌县博物馆": 1,
+      "湖北省博物馆，荆州博物馆": 1,
+      "通山县博物馆": 5,
+      "孝感市博物馆": 1,
+      "湖北省博物馆": 13,
+      "通城县博物馆": 2,
+      "武穴市博物馆": 2,
+      "随州市博物馆": 5,
+      "武汉大学历史系陈列室": 1,
+      "日本京都泉屋博古馆": 1,
+      "恩施土家族苗族自治州博物馆": 16,
+      "武汉市文物商店": 8,
+      "鄂州市博物馆": 2,
+      "长阳县博物馆": 9,
+      "原藏秭归县屈原纪念馆，今不存": 1,
+      "崇阳县博物馆": 1,
+      "涸水县博物馆": 1,
+      "秭归县屈原纪念馆": 5,
+      "咸丰县文物管理所": 5,
+      "利川市文化局": 3,
+      "五峰县博物馆": 2,
+      "巴东县文化馆": 1,
+      "建始县文物管理所": 8,
+      "恩施市文物管理所": 7,
+      "鹤峰县博物馆": 3,
+      "巴东县博物馆": 4,
+      "来凤县文物管理所": 1,
+      "巴东博物馆": 1,
+      "秖归县屈原纪念馆": 2,
+      "宜城市博物馆": 1,
+      "宣恩县文物管理所": 1,
+      "枝城市博物馆": 2,
+      "秭归屈原纪念馆": 1,
+      "襄阳隆中文物管理处": 1,
+      "钟祥市博物馆": 3,
+      "沙市市博物馆": 1,
+      "襄樊市博物馆": 1,
+      "武汉大学历史系文物陈列室": 1,
+      "武当山金顶皇经堂；武当山紫霄宫": 1,
+      "武当山金顶皇经堂；南岩石殿": 1,
+      "武当山南岩石殿；金顶皇经堂；老营仓库；紫霄宫大殿": 1,
+      "中国历史博物馆": 64,
+      "故宫博物院": 41,
+      "中国人民革命军事博物馆": 1,
+      "故宫博物院，中国历史博物馆": 1,
+      "故宫博物馆": 1,
+      "故宫博物院 8 件，中国艺术研究院音乐研究所 1 件": 1,
+      "北京大钟寺古钟博物馆": 1,
+      "故宫博物院中国历史博物馆": 1,
+      "天津市历史博物馆": 6,
+      "天津市艺术博物馆": 7,
+      "宝鸡市博物馆": 8,
+      "临潼县博物馆": 2,
+      "周原博物馆": 11,
+      "蓝田县博物馆": 1,
+      "陕西历史博物馆": 7,
+      "眉县图书博物馆": 5,
+      "扶风县博物馆": 9,
+      "岐山县博物馆": 2,
+      "西安市文物库房": 6,
+      "铜川市博物馆": 1,
+      "陕西省博物馆": 1,
+      "武功县博物馆": 2,
+      "宝鸡县博物馆": 3,
+      "西安市文物管理处": 2,
+      "咸阳市博物馆": 3,
+      "凤翔县博物馆": 2,
+      "原藏陕西省博物馆，现丢失": 1,
+      "西乡县文物管理委员会": 1,
+      "上海博物馆": 147,
+      "上海博物馆上海博物馆": 1,
+      "南京博物院": 28,
+      "东海县博物馆": 1,
+      "邳州市博物馆": 3,
+      "镇江博物馆": 9,
+      "南京市博物馆": 1,
+      "常熟博物馆": 2,
+      "徐州博物馆": 5,
+      "苏州博物馆": 1,
+      "张家港市文管会": 1,
+      "镇江博物馆；中国历史博物馆": 1,
+      "江阴博物馆": 1,
+      "扬州博物馆": 2,
+      "重庆市博物馆": 13,
+      "茂县羌族博物馆": 3,
+      "酉阳县文物管理所": 3,
+      "涪陵市文物管理所": 3,
+      "万县天城区文物管理所": 1,
+      "绵竹县文物管理所": 2,
+      "德阳市博物馆": 2,
+      "四川省博物馆": 12,
+      "会理县文物管理所": 2,
+      "原藏云阳县文物管理所": 1,
+      "绵阳市博物馆": 1,
+      "三台县文物管理所": 2,
+      "黔江县文物管理所": 4,
+      "彭水县文物管理所": 3,
+      "云阳县文物管理所": 4,
+      "巫山县文物管理所": 3,
+      "奉节县文物管理所": 3,
+      "万县三峡博物馆": 1,
+      "丰都县文物管理所": 1,
+      "万县市龙宝区文物管理所": 2,
+      "渠县历史博物馆": 1,
+      "万县市天城区文物管理所": 1,
+      "四川大学博物馆": 1,
+      "梁平县文物管理所": 1,
+      "成都市博物馆": 1,
+      "盐源县文物管理所": 1,
+      "宜宾县文化馆": 1,
+      "兴文县文化馆": 2,
+      "泸州市文物管理所": 2,
+      "南江县博物馆": 1,
+      "凉山彝族自治州博物馆": 2,
+      "万县天城区文管所": 1,
+      "甘孜藏族自治州道孚县灵雀寺": 1,
+      "甘孜藏族自治州博物馆": 2,
+      "阿坝藏族羌族自治州松潘县嘎咪寺": 2,
+      "彭山县文物管理所": 1,
+      "邓县文化馆": 1,
+      "郑州市博物馆": 2,
+      "襄城县文化馆": 1,
+      "中国社会科学院考古研究所安阳工作站": 4,
+      "中国社会科学院考古研究所": 1,
+      "河南省博物馆": 8,
+      "安阳市博物馆": 1,
+      "安阳市文物工作队": 1,
+      "新乡市博物馆": 1,
+      "平顶山文物管理委员会": 1,
+      "洛阳市文物工作队": 4,
+      "平顶山市文物管理委员会": 1,
+      "河南省文物考古研究所": 18,
+      "新郑县文物管理委员会": 1,
+      "洛阳市博物馆": 1,
+      "淅川县博物馆": 2,
+      "新郑市文物管理委员会": 4,
+      "开封市博物馆": 1,
+      "邓州市文化馆": 1,
+      "甘肃省博物馆": 3,
+      "山丹县艾黎捐赠文物博物馆": 1,
+      "永昌县文化馆": 1,
+      "夏河拉卜楞寺珍宝馆": 1,
+      "泾川县博物馆": 1,
+      "新疆维吾尔自治区博物馆": 3,
+      "山西省考古研究所侯马工作站": 9,
+      "山西省考古研究所侯马工作站；上海博物馆": 1,
+      "山西省考古研究所，馆藏号为 NDM11：6": 1,
+      "临汾地区文化局丁村民俗馆": 1,
+      "长治市博物馆": 7,
+      "山西省博物馆": 1,
+      "山西省考古研究所": 8,
+      "山西省考古所侯马工作站": 1,
+      "中国社会科学院考古研究所运城工作站、运城河东博物馆、临猗县博物馆": 1,
+      "屯留县博物馆": 1,
+      "台湾故宫博物院": 1,
+      "运城市博物馆": 1,
+      "运城河东博物馆": 1,
+      "高平市博物馆": 1,
+      "繁峙县博物馆": 1,
+      "广灵县艺人刘广运家": 1
+    }
+  },
+  "rdf": {
+    "classes": [
+      {
+        "id": "C形纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#C形纹",
+        "labels": [
+          "C形纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "三弦",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#三弦",
+        "labels": [
+          "三弦"
+        ],
+        "subClassOf": [
+          "拨奏弦鸣乐器"
+        ]
+      },
+      {
+        "id": "乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#乐器",
+        "labels": [
+          "乐器"
+        ],
+        "subClassOf": [
+          "E22_Man-Made_Object"
+        ]
+      },
+      {
+        "id": "乐器部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#乐器部件",
+        "labels": [
+          "乐器部件"
+        ],
+        "subClassOf": [
+          "E22_Man-Made_Object"
+        ]
+      },
+      {
+        "id": "乐器附属器具",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#乐器附属器具",
+        "labels": [
+          "乐器附属器具"
+        ],
+        "subClassOf": [
+          "乐器"
+        ]
+      },
+      {
+        "id": "乳钉",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#乳钉",
+        "labels": [
+          "乳钉"
+        ],
+        "subClassOf": [
+          "纹饰"
+        ]
+      },
+      {
+        "id": "二弦",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#二弦",
+        "labels": [
+          "二弦"
+        ],
+        "subClassOf": [
+          "擦奏弦鸣乐器"
+        ]
+      },
+      {
+        "id": "云纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#云纹",
+        "labels": [
+          "云纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "云雷纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#云雷纹",
+        "labels": [
+          "云雷纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "人物",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#人物",
+        "labels": [
+          "人物"
+        ],
+        "subClassOf": [
+          "E39_Actor"
+        ]
+      },
+      {
+        "id": "体鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#体鸣乐器",
+        "labels": [
+          "体鸣乐器"
+        ],
+        "subClassOf": [
+          "乐器"
+        ]
+      },
+      {
+        "id": "体鸣部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#体鸣部件",
+        "labels": [
+          "体鸣部件"
+        ],
+        "subClassOf": [
+          "乐器部件"
+        ]
+      },
+      {
+        "id": "保存状况",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#保存状况",
+        "labels": [
+          "保存状况"
+        ],
+        "subClassOf": [
+          "E3_Condition_State"
+        ]
+      },
+      {
+        "id": "兽面纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#兽面纹",
+        "labels": [
+          "兽面纹"
+        ],
+        "subClassOf": [
+          "动物纹"
+        ]
+      },
+      {
+        "id": "冠角",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#冠角",
+        "labels": [
+          "冠角"
+        ],
+        "subClassOf": [
+          "古琴部件"
+        ]
+      },
+      {
+        "id": "几何纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#几何纹",
+        "labels": [
+          "几何纹"
+        ],
+        "subClassOf": [
+          "纹饰"
+        ]
+      },
+      {
+        "id": "凤沼",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#凤沼",
+        "labels": [
+          "凤沼"
+        ],
+        "subClassOf": [
+          "古琴部件"
+        ]
+      },
+      {
+        "id": "出土地点",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#出土地点",
+        "labels": [
+          "出土地点"
+        ],
+        "subClassOf": [
+          "E53_Place"
+        ]
+      },
+      {
+        "id": "击奏弦鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#击奏弦鸣乐器",
+        "labels": [
+          "击奏弦鸣乐器"
+        ],
+        "subClassOf": [
+          "弦鸣乐器"
+        ]
+      },
+      {
+        "id": "击奏膜鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#击奏膜鸣乐器",
+        "labels": [
+          "击奏膜鸣乐器"
+        ],
+        "subClassOf": [
+          "膜鸣乐器"
+        ]
+      },
+      {
+        "id": "动物纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#动物纹",
+        "labels": [
+          "动物纹"
+        ],
+        "subClassOf": [
+          "纹饰"
+        ]
+      },
+      {
+        "id": "卷曲纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#卷曲纹",
+        "labels": [
+          "卷曲纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "历史时期",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#历史时期",
+        "labels": [
+          "历史时期"
+        ],
+        "subClassOf": [
+          "E52_Time-Span"
+        ]
+      },
+      {
+        "id": "变形兽面纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#变形兽面纹",
+        "labels": [
+          "变形兽面纹"
+        ],
+        "subClassOf": [
+          "动物纹"
+        ]
+      },
+      {
+        "id": "口",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#口",
+        "labels": [
+          "口"
+        ],
+        "subClassOf": [
+          "通用气鸣部件"
+        ]
+      },
+      {
+        "id": "古琴部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#古琴部件",
+        "labels": [],
+        "subClassOf": [
+          "弦鸣部件"
+        ]
+      },
+      {
+        "id": "句鑃",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#句鑃",
+        "labels": [
+          "句鑃"
+        ],
+        "subClassOf": [
+          "打击器类"
+        ]
+      },
+      {
+        "id": "号",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#号",
+        "labels": [
+          "号"
+        ],
+        "subClassOf": [
+          "唇振管气鸣乐器"
+        ]
+      },
+      {
+        "id": "吹嘴",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#吹嘴",
+        "labels": [
+          "吹嘴"
+        ],
+        "subClassOf": [
+          "通用气鸣部件"
+        ]
+      },
+      {
+        "id": "吹孔",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#吹孔",
+        "labels": [
+          "吹孔"
+        ],
+        "subClassOf": [
+          "边棱音气鸣部件"
+        ]
+      },
+      {
+        "id": "唇振管气鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#唇振管气鸣乐器",
+        "labels": [
+          "唇振管气鸣乐器"
+        ],
+        "subClassOf": [
+          "气鸣乐器"
+        ]
+      },
+      {
+        "id": "器身",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#器身",
+        "labels": [
+          "器身"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "回纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#回纹",
+        "labels": [
+          "回纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "圆磬",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#圆磬",
+        "labels": [
+          "圆磬"
+        ],
+        "subClassOf": [
+          "磬类"
+        ]
+      },
+      {
+        "id": "圆钟",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#圆钟",
+        "labels": [
+          "圆钟"
+        ],
+        "subClassOf": [
+          "钟类"
+        ]
+      },
+      {
+        "id": "埙",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#埙",
+        "labels": [
+          "埙"
+        ],
+        "subClassOf": [
+          "边棱音气鸣乐器"
+        ]
+      },
+      {
+        "id": "夔纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#夔纹",
+        "labels": [
+          "夔纹"
+        ],
+        "subClassOf": [
+          "动物纹"
+        ]
+      },
+      {
+        "id": "小乳钉纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#小乳钉纹",
+        "labels": [
+          "小乳钉纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "岳山",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#岳山",
+        "labels": [
+          "岳山"
+        ],
+        "subClassOf": [
+          "古琴部件"
+        ]
+      },
+      {
+        "id": "帽",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#帽",
+        "labels": [
+          "帽"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "幹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#幹",
+        "labels": [
+          "幹"
+        ],
+        "subClassOf": [
+          "铜鼓部件"
+        ]
+      },
+      {
+        "id": "底部",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#底部",
+        "labels": [
+          "底部"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "弦纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#弦纹",
+        "labels": [
+          "弦纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "弦鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#弦鸣乐器",
+        "labels": [
+          "弦鸣乐器"
+        ],
+        "subClassOf": [
+          "乐器"
+        ]
+      },
+      {
+        "id": "弦鸣部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#弦鸣部件",
+        "labels": [
+          "弦鸣部件"
+        ],
+        "subClassOf": [
+          "乐器部件"
+        ]
+      },
+      {
+        "id": "悬挂构件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#悬挂构件",
+        "labels": [
+          "悬挂构件"
+        ],
+        "subClassOf": [
+          "通用体鸣部件"
+        ]
+      },
+      {
+        "id": "悬钮",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#悬钮",
+        "labels": [
+          "悬钮"
+        ],
+        "subClassOf": [
+          "通用体鸣部件"
+        ]
+      },
+      {
+        "id": "扁钟",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#扁钟",
+        "labels": [
+          "扁钟"
+        ],
+        "subClassOf": [
+          "钟类"
+        ]
+      },
+      {
+        "id": "扉棱",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#扉棱",
+        "labels": [
+          "扉棱"
+        ],
+        "subClassOf": [
+          "通用体鸣部件"
+        ]
+      },
+      {
+        "id": "打击器类",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#打击器类",
+        "labels": [
+          "打击器类"
+        ],
+        "subClassOf": [
+          "敲奏体鸣乐器"
+        ]
+      },
+      {
+        "id": "承露",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#承露",
+        "labels": [
+          "承露"
+        ],
+        "subClassOf": [
+          "古琴部件"
+        ]
+      },
+      {
+        "id": "拨奏弦鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#拨奏弦鸣乐器",
+        "labels": [
+          "拨奏弦鸣乐器"
+        ],
+        "subClassOf": [
+          "弦鸣乐器"
+        ]
+      },
+      {
+        "id": "按音孔",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#按音孔",
+        "labels": [
+          "按音孔"
+        ],
+        "subClassOf": [
+          "通用气鸣部件"
+        ]
+      },
+      {
+        "id": "排箫",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#排箫",
+        "labels": [
+          "排箫"
+        ],
+        "subClassOf": [
+          "边棱音气鸣乐器"
+        ]
+      },
+      {
+        "id": "提琴",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#提琴",
+        "labels": [
+          "提琴"
+        ],
+        "subClassOf": [
+          "擦奏弦鸣乐器"
+        ]
+      },
+      {
+        "id": "摇奏体鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#摇奏体鸣乐器",
+        "labels": [
+          "摇奏体鸣乐器"
+        ],
+        "subClassOf": [
+          "体鸣乐器"
+        ]
+      },
+      {
+        "id": "擦奏弦鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#擦奏弦鸣乐器",
+        "labels": [
+          "擦奏弦鸣乐器"
+        ],
+        "subClassOf": [
+          "弦鸣乐器"
+        ]
+      },
+      {
+        "id": "敲奏体鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#敲奏体鸣乐器",
+        "labels": [
+          "敲奏体鸣乐器"
+        ],
+        "subClassOf": [
+          "体鸣乐器"
+        ]
+      },
+      {
+        "id": "文献",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#文献",
+        "labels": [
+          "文献"
+        ],
+        "subClassOf": [
+          "E31_Document"
+        ]
+      },
+      {
+        "id": "旋",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#旋",
+        "labels": [
+          "旋"
+        ],
+        "subClassOf": [
+          "钟类部件"
+        ]
+      },
+      {
+        "id": "木",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#木",
+        "labels": [
+          "木"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "木鱼",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#木鱼",
+        "labels": [
+          "木鱼"
+        ],
+        "subClassOf": [
+          "打击器类"
+        ]
+      },
+      {
+        "id": "机构",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#机构",
+        "labels": [
+          "机构"
+        ],
+        "subClassOf": [
+          "E39_Actor"
+        ]
+      },
+      {
+        "id": "材质",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#材质",
+        "labels": [
+          "材质"
+        ],
+        "subClassOf": [
+          "E57_Material"
+        ]
+      },
+      {
+        "id": "板",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#板",
+        "labels": [
+          "板"
+        ],
+        "subClassOf": [
+          "碰奏体鸣乐器"
+        ]
+      },
+      {
+        "id": "枚",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#枚",
+        "labels": [
+          "枚"
+        ],
+        "subClassOf": [
+          "钟类部件"
+        ]
+      },
+      {
+        "id": "柄",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#柄",
+        "labels": [
+          "柄"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "梵钟",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#梵钟",
+        "labels": [
+          "梵钟"
+        ],
+        "subClassOf": [
+          "钟类"
+        ]
+      },
+      {
+        "id": "气鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#气鸣乐器",
+        "labels": [
+          "气鸣乐器"
+        ],
+        "subClassOf": [
+          "乐器"
+        ]
+      },
+      {
+        "id": "气鸣部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#气鸣部件",
+        "labels": [
+          "气鸣部件"
+        ],
+        "subClassOf": [
+          "乐器部件"
+        ]
+      },
+      {
+        "id": "涡纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#涡纹",
+        "labels": [
+          "涡纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "漆",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#漆",
+        "labels": [
+          "漆"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "玉",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#玉",
+        "labels": [
+          "玉"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "环带纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#环带纹",
+        "labels": [
+          "环带纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "琴",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#琴",
+        "labels": [
+          "琴"
+        ],
+        "subClassOf": [
+          "拨奏弦鸣乐器"
+        ]
+      },
+      {
+        "id": "琴弦",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#琴弦",
+        "labels": [
+          "琴弦"
+        ],
+        "subClassOf": [
+          "通用弦鸣部件"
+        ]
+      },
+      {
+        "id": "琴徽",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#琴徽",
+        "labels": [
+          "琴徽"
+        ],
+        "subClassOf": [
+          "古琴部件"
+        ]
+      },
+      {
+        "id": "琵琶",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#琵琶",
+        "labels": [
+          "琵琶"
+        ],
+        "subClassOf": [
+          "拨奏弦鸣乐器"
+        ]
+      },
+      {
+        "id": "瑟",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#瑟",
+        "labels": [
+          "瑟"
+        ],
+        "subClassOf": [
+          "拨奏弦鸣乐器"
+        ]
+      },
+      {
+        "id": "瓷",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#瓷",
+        "labels": [
+          "瓷"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "甬",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#甬",
+        "labels": [
+          "甬"
+        ],
+        "subClassOf": [
+          "钟类部件"
+        ]
+      },
+      {
+        "id": "甬钟",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#甬钟",
+        "labels": [
+          "甬钟"
+        ],
+        "subClassOf": [
+          "钟类"
+        ]
+      },
+      {
+        "id": "皮",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#皮",
+        "labels": [
+          "皮"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "盘",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#盘",
+        "labels": [
+          "盘"
+        ],
+        "subClassOf": [
+          "通用体鸣部件"
+        ]
+      },
+      {
+        "id": "石",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#石",
+        "labels": [
+          "石"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "石磬",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#石磬",
+        "labels": [
+          "磬"
+        ],
+        "subClassOf": [
+          "磬类"
+        ]
+      },
+      {
+        "id": "碰奏体鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#碰奏体鸣乐器",
+        "labels": [
+          "碰奏体鸣乐器"
+        ],
+        "subClassOf": [
+          "体鸣乐器"
+        ]
+      },
+      {
+        "id": "磬类",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#磬类",
+        "labels": [
+          "磬类"
+        ],
+        "subClassOf": [
+          "敲奏体鸣乐器"
+        ]
+      },
+      {
+        "id": "窃曲纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#窃曲纹",
+        "labels": [
+          "窃曲纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "竹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#竹",
+        "labels": [
+          "竹"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "竽",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#竽",
+        "labels": [
+          "竽"
+        ],
+        "subClassOf": [
+          "簧振管气鸣乐器"
+        ]
+      },
+      {
+        "id": "笙",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#笙",
+        "labels": [
+          "笙"
+        ],
+        "subClassOf": [
+          "簧振管气鸣乐器"
+        ]
+      },
+      {
+        "id": "笙管",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#笙管",
+        "labels": [
+          "笙管"
+        ],
+        "subClassOf": [
+          "簧振管气鸣部件"
+        ]
+      },
+      {
+        "id": "笛",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#笛",
+        "labels": [
+          "笛"
+        ],
+        "subClassOf": [
+          "边棱音气鸣乐器"
+        ]
+      },
+      {
+        "id": "筑",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#筑",
+        "labels": [
+          "筑"
+        ],
+        "subClassOf": [
+          "击奏弦鸣乐器"
+        ]
+      },
+      {
+        "id": "筝",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#筝",
+        "labels": [
+          "筝"
+        ],
+        "subClassOf": [
+          "拨奏弦鸣乐器"
+        ]
+      },
+      {
+        "id": "管",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#管",
+        "labels": [
+          "管"
+        ],
+        "subClassOf": [
+          "簧振管气鸣乐器"
+        ]
+      },
+      {
+        "id": "管体",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#管体",
+        "labels": [
+          "管体"
+        ],
+        "subClassOf": [
+          "通用气鸣部件"
+        ]
+      },
+      {
+        "id": "管身",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#管身",
+        "labels": [
+          "管身"
+        ],
+        "subClassOf": [
+          "通用气鸣部件"
+        ]
+      },
+      {
+        "id": "箫",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#箫",
+        "labels": [
+          "箫"
+        ],
+        "subClassOf": [
+          "边棱音气鸣乐器"
+        ]
+      },
+      {
+        "id": "篆",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#篆",
+        "labels": [
+          "篆"
+        ],
+        "subClassOf": [
+          "铭文"
+        ]
+      },
+      {
+        "id": "篪",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#篪",
+        "labels": [
+          "篪"
+        ],
+        "subClassOf": [
+          "边棱音气鸣乐器"
+        ]
+      },
+      {
+        "id": "簧振管气鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#簧振管气鸣乐器",
+        "labels": [
+          "簧振管气鸣乐器"
+        ],
+        "subClassOf": [
+          "气鸣乐器"
+        ]
+      },
+      {
+        "id": "簧振管气鸣部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#簧振管气鸣部件",
+        "labels": [
+          "簧振管气鸣部件"
+        ],
+        "subClassOf": [
+          "气鸣部件"
+        ]
+      },
+      {
+        "id": "簧片",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#簧片",
+        "labels": [
+          "簧片"
+        ],
+        "subClassOf": [
+          "簧振管气鸣部件"
+        ]
+      },
+      {
+        "id": "纳音",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#纳音",
+        "labels": [
+          "纳音"
+        ],
+        "subClassOf": [
+          "古琴部件"
+        ]
+      },
+      {
+        "id": "纹饰",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#纹饰",
+        "labels": [
+          "纹饰"
+        ],
+        "subClassOf": [
+          "Thing"
+        ]
+      },
+      {
+        "id": "耳",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#耳",
+        "labels": [
+          "耳"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "肩部",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#肩部",
+        "labels": [
+          "肩部"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "胸部",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#胸部",
+        "labels": [
+          "胸部"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "腔部",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#腔部",
+        "labels": [
+          "腔部"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "腰部",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#腰部",
+        "labels": [
+          "腰部"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "腰鼓",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#腰鼓",
+        "labels": [
+          "腰鼓"
+        ],
+        "subClassOf": [
+          "鼓"
+        ]
+      },
+      {
+        "id": "腹部",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#腹部",
+        "labels": [
+          "腹部"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "膜鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#膜鸣乐器",
+        "labels": [
+          "膜鸣乐器"
+        ],
+        "subClassOf": [
+          "乐器"
+        ]
+      },
+      {
+        "id": "膜鸣部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#膜鸣部件",
+        "labels": [
+          "膜鸣部件"
+        ],
+        "subClassOf": [
+          "乐器部件"
+        ]
+      },
+      {
+        "id": "舞",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#舞",
+        "labels": [
+          "舞"
+        ],
+        "subClassOf": [
+          "钟类部件"
+        ]
+      },
+      {
+        "id": "虎纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#虎纹",
+        "labels": [
+          "虎纹"
+        ],
+        "subClassOf": [
+          "动物纹"
+        ]
+      },
+      {
+        "id": "蛙饰",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#蛙饰",
+        "labels": [
+          "蛙饰"
+        ],
+        "subClassOf": [
+          "铜鼓部件"
+        ]
+      },
+      {
+        "id": "蝉纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#蝉纹",
+        "labels": [
+          "蝉纹"
+        ],
+        "subClassOf": [
+          "动物纹"
+        ]
+      },
+      {
+        "id": "蟠夔纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#蟠夔纹",
+        "labels": [
+          "蟠夔纹"
+        ],
+        "subClassOf": [
+          "动物纹"
+        ]
+      },
+      {
+        "id": "蟠虺纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#蟠虺纹",
+        "labels": [
+          "蟠虺纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "蟠螭纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#蟠螭纹",
+        "labels": [
+          "蟠螭纹"
+        ],
+        "subClassOf": [
+          "动物纹"
+        ]
+      },
+      {
+        "id": "调音槽",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#调音槽",
+        "labels": [
+          "调音槽"
+        ],
+        "subClassOf": [
+          "通用弦鸣部件"
+        ]
+      },
+      {
+        "id": "象纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#象纹",
+        "labels": [
+          "象纹"
+        ],
+        "subClassOf": [
+          "动物纹"
+        ]
+      },
+      {
+        "id": "足部",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#足部",
+        "labels": [
+          "足部"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "边棱音气鸣乐器",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#边棱音气鸣乐器",
+        "labels": [
+          "边棱音气鸣乐器"
+        ],
+        "subClassOf": [
+          "气鸣乐器"
+        ]
+      },
+      {
+        "id": "边棱音气鸣部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#边棱音气鸣部件",
+        "labels": [
+          "边棱音气鸣部件"
+        ],
+        "subClassOf": [
+          "气鸣部件"
+        ]
+      },
+      {
+        "id": "通用体鸣部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#通用体鸣部件",
+        "labels": [],
+        "subClassOf": [
+          "体鸣部件"
+        ]
+      },
+      {
+        "id": "通用弦鸣部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#通用弦鸣部件",
+        "labels": [],
+        "subClassOf": [
+          "弦鸣部件"
+        ]
+      },
+      {
+        "id": "通用气鸣部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#通用气鸣部件",
+        "labels": [
+          "通用气鸣部件"
+        ],
+        "subClassOf": [
+          "气鸣部件"
+        ]
+      },
+      {
+        "id": "通用部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#通用部件",
+        "labels": [
+          "通用部件"
+        ],
+        "subClassOf": [
+          "乐器部件"
+        ]
+      },
+      {
+        "id": "錞于",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#錞于",
+        "labels": [
+          "錞于"
+        ],
+        "subClassOf": [
+          "打击器类"
+        ]
+      },
+      {
+        "id": "钟",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#钟",
+        "labels": [
+          "钟"
+        ],
+        "subClassOf": [
+          "钟类"
+        ]
+      },
+      {
+        "id": "钟类",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#钟类",
+        "labels": [
+          "钟类"
+        ],
+        "subClassOf": [
+          "敲奏体鸣乐器"
+        ]
+      },
+      {
+        "id": "钟类部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#钟类部件",
+        "labels": [],
+        "subClassOf": [
+          "体鸣部件"
+        ]
+      },
+      {
+        "id": "钮",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#钮",
+        "labels": [
+          "钮"
+        ],
+        "subClassOf": [
+          "通用体鸣部件"
+        ]
+      },
+      {
+        "id": "钮钟",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#钮钟",
+        "labels": [
+          "钮钟"
+        ],
+        "subClassOf": [
+          "钟类"
+        ]
+      },
+      {
+        "id": "钲",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#钲",
+        "labels": [
+          "钲"
+        ],
+        "subClassOf": [
+          "打击器类",
+          "钟类部件"
+        ]
+      },
+      {
+        "id": "钲间",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#钲间",
+        "labels": [
+          "钲间"
+        ],
+        "subClassOf": [
+          "钟类部件"
+        ]
+      },
+      {
+        "id": "钹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#钹",
+        "labels": [
+          "钹"
+        ],
+        "subClassOf": [
+          "碰奏体鸣乐器"
+        ]
+      },
+      {
+        "id": "铁",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#铁",
+        "labels": [
+          "铁"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "铃",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#铃",
+        "labels": [
+          "铃"
+        ],
+        "subClassOf": [
+          "摇奏体鸣乐器"
+        ]
+      },
+      {
+        "id": "铎",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#铎",
+        "labels": [
+          "铎"
+        ],
+        "subClassOf": [
+          "摇奏体鸣乐器"
+        ]
+      },
+      {
+        "id": "铙",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#铙",
+        "labels": [
+          "铙"
+        ],
+        "subClassOf": [
+          "碰奏体鸣乐器"
+        ]
+      },
+      {
+        "id": "铜",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#铜",
+        "labels": [
+          "铜"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "铜鼓",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#铜鼓",
+        "labels": [
+          "铜鼓"
+        ],
+        "subClassOf": [
+          "打击器类"
+        ]
+      },
+      {
+        "id": "铜鼓部件",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#铜鼓部件",
+        "labels": [],
+        "subClassOf": [
+          "体鸣部件"
+        ]
+      },
+      {
+        "id": "铣",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#铣",
+        "labels": [
+          "铣"
+        ],
+        "subClassOf": [
+          "钟类部件"
+        ]
+      },
+      {
+        "id": "铣间",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#铣间",
+        "labels": [
+          "铣间"
+        ],
+        "subClassOf": [
+          "钟类部件"
+        ]
+      },
+      {
+        "id": "铭文",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#铭文",
+        "labels": [
+          "铭文"
+        ],
+        "subClassOf": [
+          "纹饰"
+        ]
+      },
+      {
+        "id": "银",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#银",
+        "labels": [
+          "银"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "锣",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#锣",
+        "labels": [
+          "锣"
+        ],
+        "subClassOf": [
+          "打击器类"
+        ]
+      },
+      {
+        "id": "镈",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#镈",
+        "labels": [
+          "镈"
+        ],
+        "subClassOf": [
+          "钟类"
+        ]
+      },
+      {
+        "id": "阮",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#阮",
+        "labels": [
+          "阮"
+        ],
+        "subClassOf": [
+          "拨奏弦鸣乐器"
+        ]
+      },
+      {
+        "id": "陶",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#陶",
+        "labels": [
+          "陶"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "隧",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#隧",
+        "labels": [
+          "隧"
+        ],
+        "subClassOf": [
+          "钟类部件"
+        ]
+      },
+      {
+        "id": "雁足",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#雁足",
+        "labels": [
+          "雁足"
+        ],
+        "subClassOf": [
+          "古琴部件"
+        ]
+      },
+      {
+        "id": "雷云纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#雷云纹",
+        "labels": [
+          "雷云纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "雷纹",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#雷纹",
+        "labels": [
+          "雷纹"
+        ],
+        "subClassOf": [
+          "几何纹"
+        ]
+      },
+      {
+        "id": "青铜",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#青铜",
+        "labels": [
+          "青铜"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "革",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#革",
+        "labels": [
+          "革"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "音乐性能",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#音乐性能",
+        "labels": [
+          "音乐性能"
+        ],
+        "subClassOf": [
+          "Thing"
+        ]
+      },
+      {
+        "id": "额部",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#额部",
+        "labels": [
+          "额部"
+        ],
+        "subClassOf": [
+          "通用部件"
+        ]
+      },
+      {
+        "id": "骨",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#骨",
+        "labels": [
+          "骨"
+        ],
+        "subClassOf": [
+          "材质"
+        ]
+      },
+      {
+        "id": "骨哨",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#骨哨",
+        "labels": [
+          "哨"
+        ],
+        "subClassOf": [
+          "边棱音气鸣乐器"
+        ]
+      },
+      {
+        "id": "鼓",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#鼓",
+        "labels": [
+          "鼓"
+        ],
+        "subClassOf": [
+          "击奏膜鸣乐器"
+        ]
+      },
+      {
+        "id": "鼓环",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#鼓环",
+        "labels": [
+          "鼓环"
+        ],
+        "subClassOf": [
+          "膜鸣部件"
+        ]
+      },
+      {
+        "id": "鼓部",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#鼓部",
+        "labels": [
+          "鼓部"
+        ],
+        "subClassOf": [
+          "膜鸣部件"
+        ]
+      },
+      {
+        "id": "鼓面",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#鼓面",
+        "labels": [
+          "鼓面"
+        ],
+        "subClassOf": [
+          "膜鸣部件"
+        ]
+      },
+      {
+        "id": "龙池",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#龙池",
+        "labels": [
+          "龙池"
+        ],
+        "subClassOf": [
+          "古琴部件"
+        ]
+      },
+      {
+        "id": "E22_Man-Made_Object",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/E22_Man-Made_Object",
+        "labels": [
+          "E22_Man-Made_Object"
+        ],
+        "subClassOf": [
+          "Thing"
+        ]
+      },
+      {
+        "id": "E31_Document",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/E31_Document",
+        "labels": [
+          "E31_Document"
+        ],
+        "subClassOf": [
+          "Thing"
+        ]
+      },
+      {
+        "id": "E39_Actor",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
+        "labels": [
+          "E39_Actor"
+        ],
+        "subClassOf": [
+          "Thing"
+        ]
+      },
+      {
+        "id": "E3_Condition_State",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/E3_Condition_State",
+        "labels": [
+          "E3_Condition_State"
+        ],
+        "subClassOf": [
+          "Thing"
+        ]
+      },
+      {
+        "id": "E52_Time-Span",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/E52_Time-Span",
+        "labels": [
+          "E52_Time-Span"
+        ],
+        "subClassOf": [
+          "Thing"
+        ]
+      },
+      {
+        "id": "E53_Place",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
+        "labels": [
+          "E53_Place"
+        ],
+        "subClassOf": [
+          "Thing"
+        ]
+      },
+      {
+        "id": "E57_Material",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/E57_Material",
+        "labels": [
+          "E57_Material"
+        ],
+        "subClassOf": [
+          "Thing"
+        ]
+      },
+      {
+        "id": "Thing",
+        "uri": "http://www.w3.org/2002/07/owl#Thing",
+        "labels": [
+          "Thing"
+        ],
+        "subClassOf": []
+      }
+    ],
+    "object_properties": [
+      {
+        "id": "appearsOn",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#appearsOn",
+        "labels": [
+          "出现于"
+        ],
+        "domain": [
+          "铭文"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [
+          "bearsInscription"
+        ],
+        "subPropertyOf": []
+      },
+      {
+        "id": "bearsInscription",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#bearsInscription",
+        "labels": [
+          "带有铭文"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "铭文"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "decorates",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#decorates",
+        "labels": [
+          "装饰于"
+        ],
+        "domain": [
+          "纹饰"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [
+          "hasDecoration"
+        ],
+        "subPropertyOf": []
+      },
+      {
+        "id": "discoveredBy",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#discoveredBy",
+        "labels": [
+          "发现者"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "人物"
+        ],
+        "inverseOf": [
+          "isDiscovererOf"
+        ],
+        "subPropertyOf": []
+      },
+      {
+        "id": "documentedIn",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#documentedIn",
+        "labels": [
+          "记载于"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "文献"
+        ],
+        "inverseOf": [
+          "documents"
+        ],
+        "subPropertyOf": [
+          "P70i_is_documented_in"
+        ]
+      },
+      {
+        "id": "documents",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#documents",
+        "labels": [
+          "记载对象"
+        ],
+        "domain": [
+          "文献"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": [
+          "P70_documents"
+        ]
+      },
+      {
+        "id": "excavatedFrom",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#excavatedFrom",
+        "labels": [
+          "出土自"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "出土地点"
+        ],
+        "inverseOf": [
+          "isExcavationSiteOf"
+        ],
+        "subPropertyOf": [
+          "P53_has_former_or_current_location"
+        ]
+      },
+      {
+        "id": "hasAcousticProperty",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasAcousticProperty",
+        "labels": [
+          "有音乐性能"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "音乐性能"
+        ],
+        "inverseOf": [
+          "isPropertyOf"
+        ],
+        "subPropertyOf": []
+      },
+      {
+        "id": "hasCondition",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasCondition",
+        "labels": [
+          "有保存状况"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "保存状况"
+        ],
+        "inverseOf": [
+          "isConditionOf"
+        ],
+        "subPropertyOf": []
+      },
+      {
+        "id": "hasDecoration",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasDecoration",
+        "labels": [
+          "有纹饰"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "纹饰"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "hasFindSpot",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasFindSpot",
+        "labels": [
+          "有出土地"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "出土地点"
+        ],
+        "inverseOf": [
+          "isFindSpotOf"
+        ],
+        "subPropertyOf": [
+          "P53_has_former_or_current_location"
+        ]
+      },
+      {
+        "id": "hasMaterial",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasMaterial",
+        "labels": [
+          "材质为"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "材质"
+        ],
+        "inverseOf": [
+          "isMaterialOf"
+        ],
+        "subPropertyOf": [
+          "P45_consists_of"
+        ]
+      },
+      {
+        "id": "hasPart",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasPart",
+        "labels": [
+          "有部件"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "乐器部件"
+        ],
+        "inverseOf": [
+          "isPartOf"
+        ],
+        "subPropertyOf": [
+          "P46_is_composed_of"
+        ]
+      },
+      {
+        "id": "heldBy",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#heldBy",
+        "labels": [
+          "现藏于"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "机构"
+        ],
+        "inverseOf": [
+          "holdsInstrument"
+        ],
+        "subPropertyOf": [
+          "P50_has_current_keeper"
+        ]
+      },
+      {
+        "id": "holdsInstrument",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#holdsInstrument",
+        "labels": [
+          "收藏乐器"
+        ],
+        "domain": [
+          "机构"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "isConditionOf",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#isConditionOf",
+        "labels": [
+          "属于保存状况"
+        ],
+        "domain": [
+          "保存状况"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "isDiscovererOf",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#isDiscovererOf",
+        "labels": [
+          "为发现者"
+        ],
+        "domain": [
+          "人物"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "isExcavationSiteOf",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#isExcavationSiteOf",
+        "labels": [
+          "为出土地"
+        ],
+        "domain": [
+          "出土地点"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "isFindSpotOf",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#isFindSpotOf",
+        "labels": [
+          "为出土地点"
+        ],
+        "domain": [
+          "出土地点"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "isMaterialOf",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#isMaterialOf",
+        "labels": [
+          "为材质"
+        ],
+        "domain": [
+          "材质"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "isPartOf",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#isPartOf",
+        "labels": [
+          "属于部件"
+        ],
+        "domain": [
+          "乐器部件"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": [
+          "P46i_forms_part_of"
+        ]
+      },
+      {
+        "id": "isProductionPeriodOf",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#isProductionPeriodOf",
+        "labels": [
+          "为制作时期"
+        ],
+        "domain": [
+          "历史时期"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [
+          "producedInPeriod"
+        ],
+        "subPropertyOf": []
+      },
+      {
+        "id": "isPropertyOf",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#isPropertyOf",
+        "labels": [
+          "属于音乐性能"
+        ],
+        "domain": [
+          "音乐性能"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "isUserOf",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#isUserOf",
+        "labels": [
+          "为使用者"
+        ],
+        "domain": [
+          "人物"
+        ],
+        "range": [
+          "乐器"
+        ],
+        "inverseOf": [
+          "usedBy"
+        ],
+        "subPropertyOf": []
+      },
+      {
+        "id": "producedInPeriod",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#producedInPeriod",
+        "labels": [
+          "制作于时期"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "历史时期"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "usedBy",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#usedBy",
+        "labels": [
+          "使用者"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "人物"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "P14_carried_out_by",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
+        "labels": [
+          "P14 由...执行"
+        ],
+        "domain": [],
+        "range": [
+          "E39_Actor"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "P45_consists_of",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/P45_consists_of",
+        "labels": [
+          "P45 由材料构成"
+        ],
+        "domain": [],
+        "range": [
+          "E57_Material"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "P46_is_composed_of",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of",
+        "labels": [
+          "P46 由部分组成"
+        ],
+        "domain": [],
+        "range": [],
+        "inverseOf": [
+          "P46i_forms_part_of"
+        ],
+        "subPropertyOf": []
+      },
+      {
+        "id": "P46i_forms_part_of",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of",
+        "labels": [
+          "P46i 构成部分"
+        ],
+        "domain": [],
+        "range": [],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "P4_has_time-span",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span",
+        "labels": [
+          "P4 有时间跨度"
+        ],
+        "domain": [],
+        "range": [
+          "E52_Time-Span"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "P50_has_current_keeper",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper",
+        "labels": [
+          "P50 当前保管者"
+        ],
+        "domain": [],
+        "range": [
+          "E39_Actor"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "P53_has_former_or_current_location",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location",
+        "labels": [
+          "P53 曾在或现处位置"
+        ],
+        "domain": [],
+        "range": [
+          "E53_Place"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "P70_documents",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/P70_documents",
+        "labels": [
+          "P70 记录"
+        ],
+        "domain": [
+          "E31_Document"
+        ],
+        "range": [],
+        "inverseOf": [
+          "P70i_is_documented_in"
+        ],
+        "subPropertyOf": []
+      },
+      {
+        "id": "P70i_is_documented_in",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/P70i_is_documented_in",
+        "labels": [
+          "P70i 被记录于"
+        ],
+        "domain": [],
+        "range": [
+          "E31_Document"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      },
+      {
+        "id": "P7_took_place_at",
+        "uri": "http://www.cidoc-crm.org/cidoc-crm/P7_took_place_at",
+        "labels": [
+          "P7 发生于"
+        ],
+        "domain": [],
+        "range": [
+          "E53_Place"
+        ],
+        "inverseOf": [],
+        "subPropertyOf": []
+      }
+    ],
+    "data_properties": [
+      {
+        "id": "archaeologyDescription",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#archaeologyDescription",
+        "labels": [
+          "考古资料描述"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "string"
+        ]
+      },
+      {
+        "id": "characterCount",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#characterCount",
+        "labels": [
+          "字数"
+        ],
+        "domain": [
+          "铭文"
+        ],
+        "range": [
+          "integer"
+        ]
+      },
+      {
+        "id": "hasAccessionNumber",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasAccessionNumber",
+        "labels": [
+          "有馆藏号"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "string"
+        ]
+      },
+      {
+        "id": "hasDimension",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasDimension",
+        "labels": [
+          "有尺寸"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "string"
+        ]
+      },
+      {
+        "id": "hasDimensionNote",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasDimensionNote",
+        "labels": [
+          "尺寸说明"
+        ],
+        "domain": [
+          "Thing"
+        ],
+        "range": [
+          "string"
+        ]
+      },
+      {
+        "id": "hasFrequency",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasFrequency",
+        "labels": [
+          "有频率"
+        ],
+        "domain": [
+          "音乐性能"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "hasPitch",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasPitch",
+        "labels": [
+          "有音高"
+        ],
+        "domain": [
+          "音乐性能"
+        ],
+        "range": [
+          "string"
+        ]
+      },
+      {
+        "id": "hasSerialNumber",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasSerialNumber",
+        "labels": [
+          "有田野号"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "string"
+        ]
+      },
+      {
+        "id": "hasTuningTrace",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasTuningTrace",
+        "labels": [
+          "有调音痕迹"
+        ],
+        "domain": [
+          "音乐性能"
+        ],
+        "range": [
+          "string"
+        ]
+      },
+      {
+        "id": "hasWeight",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#hasWeight",
+        "labels": [
+          "有重量"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "inscriptionText",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#inscriptionText",
+        "labels": [
+          "铭文原文"
+        ],
+        "domain": [
+          "铭文"
+        ],
+        "range": [
+          "string"
+        ]
+      },
+      {
+        "id": "inscriptionTranslation",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#inscriptionTranslation",
+        "labels": [
+          "铭文释文"
+        ],
+        "domain": [
+          "铭文"
+        ],
+        "range": [
+          "string"
+        ]
+      },
+      {
+        "id": "musicPerformanceDesc",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#musicPerformanceDesc",
+        "labels": [
+          "音乐性能描述"
+        ],
+        "domain": [
+          "音乐性能"
+        ],
+        "range": [
+          "string"
+        ]
+      },
+      {
+        "id": "overallDiameter",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#overallDiameter",
+        "labels": [
+          "全径"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "overallHeight",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#overallHeight",
+        "labels": [
+          "全高"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "overallLength",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#overallLength",
+        "labels": [
+          "全长"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "overallThickness",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#overallThickness",
+        "labels": [
+          "全体厚度"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "overallWidth",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#overallWidth",
+        "labels": [
+          "全宽"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "partCount",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#partCount",
+        "labels": [
+          "有数量"
+        ],
+        "domain": [
+          "乐器部件"
+        ],
+        "range": [
+          "integer"
+        ]
+      },
+      {
+        "id": "partDiameter",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#partDiameter",
+        "labels": [
+          "有直径"
+        ],
+        "domain": [
+          "乐器部件"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "partHeight",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#partHeight",
+        "labels": [
+          "有高度"
+        ],
+        "domain": [
+          "乐器部件"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "partLength",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#partLength",
+        "labels": [
+          "有长度"
+        ],
+        "domain": [
+          "乐器部件"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "partSpacing",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#partSpacing",
+        "labels": [
+          "有间距"
+        ],
+        "domain": [
+          "乐器部件"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "partThickness",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#partThickness",
+        "labels": [
+          "有厚度"
+        ],
+        "domain": [
+          "乐器部件"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "partWeight",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#partWeight",
+        "labels": [
+          "有重量"
+        ],
+        "domain": [
+          "乐器部件"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "partWidth",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#partWidth",
+        "labels": [
+          "有宽度"
+        ],
+        "domain": [
+          "乐器部件"
+        ],
+        "range": [
+          "double"
+        ]
+      },
+      {
+        "id": "structureDescription",
+        "uri": "http://example.org/zhongguo-yinyue-wenwu-benti#structureDescription",
+        "labels": [
+          "形制描述"
+        ],
+        "domain": [
+          "乐器"
+        ],
+        "range": [
+          "string"
+        ]
+      }
+    ],
+    "individual_counts": {
+      "}Ontology": 1,
+      "}ObjectProperty": 36,
+      "TransitiveProperty": 2,
+      "FunctionalProperty": 3,
+      "}DatatypeProperty": 27,
+      "}Class": 179,
+      "}NamedIndividual": 1485,
+      "埙": 7,
+      "钟类": 22,
+      "音乐性能": 75,
+      "纹饰": 255,
+      "铭文": 41,
+      "枚": 38,
+      "隧": 15,
+      "舞": 72,
+      "旋": 16,
+      "甬": 38,
+      "钲": 24,
+      "篆": 40,
+      "钮": 32,
+      "鼓部": 45,
+      "镈": 13,
+      "器身": 64,
+      "钲间": 1,
+      "底部": 23,
+      "口": 15,
+      "悬挂构件": 1,
+      "柄": 19,
+      "铃": 6,
+      "乳钉": 2,
+      "铎": 3,
+      "句鑃": 3,
+      "錞于": 4,
+      "盘": 3,
+      "肩部": 16,
+      "铜鼓": 8,
+      "耳": 9,
+      "鼓面": 16,
+      "胸部": 7,
+      "足部": 7,
+      "蛙饰": 3,
+      "腰部": 5,
+      "石磬": 5,
+      "钹": 10,
+      "帽": 1,
+      "吹嘴": 4,
+      "腹部": 2,
+      "笛": 3,
+      "箫": 6,
+      "管身": 4,
+      "排箫": 2,
+      "篪": 2,
+      "笙": 3,
+      "腰鼓": 2,
+      "鼓": 4,
+      "板": 3,
+      "琴": 16,
+      "承露": 13,
+      "凤沼": 13,
+      "冠角": 12,
+      "龙池": 14,
+      "纳音": 13,
+      "琴弦": 16,
+      "岳山": 14,
+      "额部": 2,
+      "瑟": 2,
+      "二弦": 1,
+      "乐器附属器具": 2,
+      "管": 1,
+      "骨哨": 1,
+      "铙": 6,
+      "铣": 20,
+      "铣间": 20,
+      "三弦": 1,
+      "琵琶": 1,
+      "提琴": 1,
+      "锣": 1,
+      "调音槽": 1,
+      "出土地点": 26,
+      "保存状况": 3,
+      "机构": 5,
+      "历史时期": 32,
+      "瓷": 1,
+      "革": 1,
+      "骨": 1,
+      "木": 1,
+      "皮": 1,
+      "漆": 1,
+      "青铜": 1,
+      "石": 1,
+      "陶": 1,
+      "铁": 1,
+      "铜": 1,
+      "银": 1,
+      "玉": 1,
+      "竹": 1,
+      "}Thing": 1,
+      "文献": 119
+    }
+  }
+}

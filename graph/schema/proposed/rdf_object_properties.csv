@@ -1,0 +1,37 @@
+﻿property_id,labels,domain,range,inverseOf,subPropertyOf,uri
+appearsOn,出现于,铭文,乐器,bearsInscription,,http://example.org/zhongguo-yinyue-wenwu-benti#appearsOn
+bearsInscription,带有铭文,乐器,铭文,,,http://example.org/zhongguo-yinyue-wenwu-benti#bearsInscription
+decorates,装饰于,纹饰,乐器,hasDecoration,,http://example.org/zhongguo-yinyue-wenwu-benti#decorates
+discoveredBy,发现者,乐器,人物,isDiscovererOf,,http://example.org/zhongguo-yinyue-wenwu-benti#discoveredBy
+documentedIn,记载于,乐器,文献,documents,P70i_is_documented_in,http://example.org/zhongguo-yinyue-wenwu-benti#documentedIn
+documents,记载对象,文献,乐器,,P70_documents,http://example.org/zhongguo-yinyue-wenwu-benti#documents
+excavatedFrom,出土自,乐器,出土地点,isExcavationSiteOf,P53_has_former_or_current_location,http://example.org/zhongguo-yinyue-wenwu-benti#excavatedFrom
+hasAcousticProperty,有音乐性能,乐器,音乐性能,isPropertyOf,,http://example.org/zhongguo-yinyue-wenwu-benti#hasAcousticProperty
+hasCondition,有保存状况,乐器,保存状况,isConditionOf,,http://example.org/zhongguo-yinyue-wenwu-benti#hasCondition
+hasDecoration,有纹饰,乐器,纹饰,,,http://example.org/zhongguo-yinyue-wenwu-benti#hasDecoration
+hasFindSpot,有出土地,乐器,出土地点,isFindSpotOf,P53_has_former_or_current_location,http://example.org/zhongguo-yinyue-wenwu-benti#hasFindSpot
+hasMaterial,材质为,乐器,材质,isMaterialOf,P45_consists_of,http://example.org/zhongguo-yinyue-wenwu-benti#hasMaterial
+hasPart,有部件,乐器,乐器部件,isPartOf,P46_is_composed_of,http://example.org/zhongguo-yinyue-wenwu-benti#hasPart
+heldBy,现藏于,乐器,机构,holdsInstrument,P50_has_current_keeper,http://example.org/zhongguo-yinyue-wenwu-benti#heldBy
+holdsInstrument,收藏乐器,机构,乐器,,,http://example.org/zhongguo-yinyue-wenwu-benti#holdsInstrument
+isConditionOf,属于保存状况,保存状况,乐器,,,http://example.org/zhongguo-yinyue-wenwu-benti#isConditionOf
+isDiscovererOf,为发现者,人物,乐器,,,http://example.org/zhongguo-yinyue-wenwu-benti#isDiscovererOf
+isExcavationSiteOf,为出土地,出土地点,乐器,,,http://example.org/zhongguo-yinyue-wenwu-benti#isExcavationSiteOf
+isFindSpotOf,为出土地点,出土地点,乐器,,,http://example.org/zhongguo-yinyue-wenwu-benti#isFindSpotOf
+isMaterialOf,为材质,材质,乐器,,,http://example.org/zhongguo-yinyue-wenwu-benti#isMaterialOf
+isPartOf,属于部件,乐器部件,乐器,,P46i_forms_part_of,http://example.org/zhongguo-yinyue-wenwu-benti#isPartOf
+isProductionPeriodOf,为制作时期,历史时期,乐器,producedInPeriod,,http://example.org/zhongguo-yinyue-wenwu-benti#isProductionPeriodOf
+isPropertyOf,属于音乐性能,音乐性能,乐器,,,http://example.org/zhongguo-yinyue-wenwu-benti#isPropertyOf
+isUserOf,为使用者,人物,乐器,usedBy,,http://example.org/zhongguo-yinyue-wenwu-benti#isUserOf
+producedInPeriod,制作于时期,乐器,历史时期,,,http://example.org/zhongguo-yinyue-wenwu-benti#producedInPeriod
+usedBy,使用者,乐器,人物,,,http://example.org/zhongguo-yinyue-wenwu-benti#usedBy
+P14_carried_out_by,P14 由...执行,,E39_Actor,,,http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by
+P45_consists_of,P45 由材料构成,,E57_Material,,,http://www.cidoc-crm.org/cidoc-crm/P45_consists_of
+P46_is_composed_of,P46 由部分组成,,,P46i_forms_part_of,,http://www.cidoc-crm.org/cidoc-crm/P46_is_composed_of
+P46i_forms_part_of,P46i 构成部分,,,,,http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of
+P4_has_time-span,P4 有时间跨度,,E52_Time-Span,,,http://www.cidoc-crm.org/cidoc-crm/P4_has_time-span
+P50_has_current_keeper,P50 当前保管者,,E39_Actor,,,http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper
+P53_has_former_or_current_location,P53 曾在或现处位置,,E53_Place,,,http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location
+P70_documents,P70 记录,E31_Document,,P70i_is_documented_in,,http://www.cidoc-crm.org/cidoc-crm/P70_documents
+P70i_is_documented_in,P70i 被记录于,,E31_Document,,,http://www.cidoc-crm.org/cidoc-crm/P70i_is_documented_in
+P7_took_place_at,P7 发生于,,E53_Place,,,http://www.cidoc-crm.org/cidoc-crm/P7_took_place_at

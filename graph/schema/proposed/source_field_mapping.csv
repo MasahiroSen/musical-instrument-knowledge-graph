@@ -1,0 +1,24 @@
+﻿source_field_or_label,source_type,target_label,target_property_or_rel,notes
+record_id,xlsx字段,Artifact,artifactId/sourceRecordId,作为实例稳定主键的一部分，建议拼接卷名避免跨卷重复。
+器物名称,xlsx字段,Artifact,name,真实乐器文物实例名称。
+乐器类型,xlsx字段,InstrumentCategory,(:Artifact)-[:INSTANCE_OF]->(:InstrumentCategory),与 RDF 中体鸣乐器及其子类对齐。
+数量,xlsx字段,Artifact,quantity,可作为属性；若描述编组，可进一步建 Group/Set。
+时代,xlsx字段,HistoricalPeriod,(:Artifact)-[:DATED_TO]->(:HistoricalPeriod),保留 rawText，后续规范化到朝代/绝对年代。
+机构,xlsx字段,CollectionInstitution,(:Artifact)-[:COLLECTED_BY]->(:CollectionInstitution),现藏/保管机构。
+编号,xlsx字段,Identifier,(:Artifact)-[:HAS_IDENTIFIER]->(:Identifier),馆藏号、登记号等。
+考古资料,xlsx字段,Artifact,archaeologyDescription/rawText,保留全文，供证据片段和回溯。
+出土时间,xlsx字段,ArchaeologicalEvent,(:Artifact)-[:DISCOVERED_IN_EVENT]->(:ArchaeologicalEvent),事件 dateText。
+移交时间,xlsx字段,ArchaeologicalEvent,(:Artifact)-[:TRANSFERRED_IN_EVENT]->(:ArchaeologicalEvent),可作为文物流转/移交事件。
+出土地点,xlsx字段/NER标签,ExcavationSite,(:Artifact)-[:EXCAVATED_AT]->(:ExcavationSite),进一步拆分省市县/遗址/墓葬。
+原藏机构,xlsx字段,CollectionInstitution,(:Artifact)-[:FORMERLY_HELD_BY]->(:CollectionInstitution),区别于当前收藏/保管机构。
+音乐性能,xlsx字段,AcousticProperty,(:Artifact)-[:HAS_ACOUSTIC_PROPERTY]->(:AcousticProperty),音高、频率、调音痕迹等。
+文献,xlsx字段/NER标签,Literature,(:Artifact)-[:DOCUMENTED_IN]->(:Literature),《中国音乐文物大系》卷册、页码、其他引文。
+形制纹饰,xlsx字段,ShapeForm/Decoration/Part/Dimension,HAS_FORM/HAS_DECORATION/HAS_PART/HAS_DIMENSION,字段内复合信息需由 NER/RE 与规则拆解。
+乐器部件,NER标签,Part,(:Artifact)-[:HAS_PART]->(:Part),体鸣器常见部位如钮、甬、鼓、钲、枚、舞、孔、口、器身。
+数据属性,NER标签,Dimension,HAS_DIMENSION,需结合关系标签判定 metric，如全长/有直径。
+保存状况,NER标签,Condition,HAS_CONDITION,完整、残缺、修复、断裂、磨损等。
+材质,NER标签,Material,MADE_OF,青铜、陶、石、骨等。
+纹饰,NER标签,Decoration,HAS_DECORATION,兽面纹、云雷纹、弦纹等，与 RDF 纹饰层级对齐。
+铭文,NER标签,Inscription,BEARS_INSCRIPTION,铭文原文、释文、字数。
+人物,NER标签,Person,INVOLVES_PERSON/DISCOVERED_BY,发现者、发掘者、使用者需按上下文角色判定。
+田野号,NER标签,Identifier,HAS_IDENTIFIER(identifierType=田野号),考古发掘编号。
